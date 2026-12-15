@@ -1,0 +1,3316 @@
+{
+  "frequency_GHz": 9.4,
+  "solution": "Setup_Adaptive_9p4GHz : LastAdaptive",
+  "units": "dBi",
+  "angle_convention": "Planar angle 0 deg = +z broadside; increasing angle turns clockwise when 0 is placed at the top of the polar chart.",
+  "planes": {
+    "E_plane_xz": {
+      "title": "E-plane x-z at 9.4 GHz",
+      "halves": [
+        {
+          "phi_deg": 0,
+          "half": "+x",
+          "theta_points": 91,
+          "theta_range_deg": [
+            0.0,
+            180.0
+          ]
+        },
+        {
+          "phi_deg": 180,
+          "half": "-x",
+          "theta_points": 91,
+          "theta_range_deg": [
+            0.0,
+            180.0
+          ]
+        }
+      ],
+      "curve": [
+        {
+          "planar_angle_deg": 0.0,
+          "realized_gain_total_dBi": 6.016626357269636,
+          "realized_gain_co_pol_dBi": 6.016614253373115,
+          "realized_gain_cross_pol_dBi": -49.53197078618543,
+          "gain_total_dBi": 6.611907429809774,
+          "gain_co_pol_dBi": 6.611895325913252,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 2.0,
+          "realized_gain_total_dBi": 6.076522441110022,
+          "realized_gain_co_pol_dBi": 6.076508024835952,
+          "realized_gain_cross_pol_dBi": -48.7127975790646,
+          "gain_total_dBi": 6.6718035136501594,
+          "gain_co_pol_dBi": 6.671789097376091,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 4.0,
+          "realized_gain_total_dBi": 6.128956410926029,
+          "realized_gain_co_pol_dBi": 6.12893909518621,
+          "realized_gain_cross_pol_dBi": -47.8644848441403,
+          "gain_total_dBi": 6.724237483466165,
+          "gain_co_pol_dBi": 6.724220167726348,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 6.0,
+          "realized_gain_total_dBi": 6.175544081294745,
+          "realized_gain_co_pol_dBi": 6.175524318975301,
+          "realized_gain_cross_pol_dBi": -47.24392976198825,
+          "gain_total_dBi": 6.770825153834882,
+          "gain_co_pol_dBi": 6.770805391515438,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 8.0,
+          "realized_gain_total_dBi": 6.218105630594723,
+          "realized_gain_co_pol_dBi": 6.218085069455018,
+          "realized_gain_cross_pol_dBi": -47.02927592351119,
+          "gain_total_dBi": 6.813386703134859,
+          "gain_co_pol_dBi": 6.8133661419951554,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 10.0,
+          "realized_gain_total_dBi": 6.258429322212802,
+          "realized_gain_co_pol_dBi": 6.258410394567119,
+          "realized_gain_cross_pol_dBi": -47.348457279047615,
+          "gain_total_dBi": 6.853710394752939,
+          "gain_co_pol_dBi": 6.8536914671072555,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 12.0,
+          "realized_gain_total_dBi": 6.29802792260084,
+          "realized_gain_co_pol_dBi": 6.298012977924952,
+          "realized_gain_cross_pol_dBi": -48.33495765464673,
+          "gain_total_dBi": 6.893308995140978,
+          "gain_co_pol_dBi": 6.893294050465089,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 14.0,
+          "realized_gain_total_dBi": 6.337921632046854,
+          "realized_gain_co_pol_dBi": 6.337911964172677,
+          "realized_gain_cross_pol_dBi": -50.18661641855586,
+          "gain_total_dBi": 6.933202704586991,
+          "gain_co_pol_dBi": 6.933193036712815,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 16.0,
+          "realized_gain_total_dBi": 6.378479848325934,
+          "realized_gain_co_pol_dBi": 6.378475066861795,
+          "realized_gain_cross_pol_dBi": -53.203756625300315,
+          "gain_total_dBi": 6.973760920866072,
+          "gain_co_pol_dBi": 6.973756139401932,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 18.0,
+          "realized_gain_total_dBi": 6.419345990892726,
+          "realized_gain_co_pol_dBi": 6.419344065969431,
+          "realized_gain_cross_pol_dBi": -57.11436379863676,
+          "gain_total_dBi": 7.014627063432864,
+          "gain_co_pol_dBi": 7.014625138509568,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 20.0,
+          "realized_gain_total_dBi": 6.459455929763404,
+          "realized_gain_co_pol_dBi": 6.459453938867964,
+          "realized_gain_cross_pol_dBi": -56.92790365533192,
+          "gain_total_dBi": 7.0547370023035425,
+          "gain_co_pol_dBi": 7.054735011408101,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 22.0,
+          "realized_gain_total_dBi": 6.497144358815187,
+          "realized_gain_co_pol_dBi": 6.497139628348605,
+          "realized_gain_cross_pol_dBi": -53.13166133145921,
+          "gain_total_dBi": 7.092425431355323,
+          "gain_co_pol_dBi": 7.092420700888741,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 24.0,
+          "realized_gain_total_dBi": 6.53031878793888,
+          "realized_gain_co_pol_dBi": 6.530309924333185,
+          "realized_gain_cross_pol_dBi": -50.37142447872032,
+          "gain_total_dBi": 7.125599860479017,
+          "gain_co_pol_dBi": 7.125590996873322,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 26.0,
+          "realized_gain_total_dBi": 6.556671110495466,
+          "realized_gain_co_pol_dBi": 6.55665846070613,
+          "realized_gain_cross_pol_dBi": -48.800345397203046,
+          "gain_total_dBi": 7.151952183035602,
+          "gain_co_pol_dBi": 7.151939533246266,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 28.0,
+          "realized_gain_total_dBi": 6.573893434394643,
+          "realized_gain_co_pol_dBi": 6.57387877940233,
+          "realized_gain_cross_pol_dBi": -48.14410105623176,
+          "gain_total_dBi": 7.16917450693478,
+          "gain_co_pol_dBi": 7.169159851942468,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 29.999999999999996,
+          "realized_gain_total_dBi": 6.579867450459891,
+          "realized_gain_co_pol_dBi": 6.579853083928471,
+          "realized_gain_cross_pol_dBi": -48.22446357528641,
+          "gain_total_dBi": 7.175148523000029,
+          "gain_co_pol_dBi": 7.175134156468608,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 32.0,
+          "realized_gain_total_dBi": 6.5728031631257515,
+          "realized_gain_co_pol_dBi": 6.5727907735074815,
+          "realized_gain_cross_pol_dBi": -48.874466887813426,
+          "gain_total_dBi": 7.168084235665888,
+          "gain_co_pol_dBi": 7.16807184604762,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 34.0,
+          "realized_gain_total_dBi": 6.551311315634449,
+          "realized_gain_co_pol_dBi": 6.5513011586741685,
+          "realized_gain_cross_pol_dBi": -49.758899334274176,
+          "gain_total_dBi": 7.146592388174586,
+          "gain_co_pol_dBi": 7.146582231214307,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 36.0,
+          "realized_gain_total_dBi": 6.514402997523741,
+          "realized_gain_co_pol_dBi": 6.514393701341553,
+          "realized_gain_cross_pol_dBi": -50.18039849794029,
+          "gain_total_dBi": 7.10968407006388,
+          "gain_co_pol_dBi": 7.10967477388169,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 38.0,
+          "realized_gain_total_dBi": 6.461419255220405,
+          "realized_gain_co_pol_dBi": 6.46140831997783,
+          "realized_gain_cross_pol_dBi": -49.52814511176621,
+          "gain_total_dBi": 7.056700327760543,
+          "gain_co_pol_dBi": 7.056689392517966,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 40.0,
+          "realized_gain_total_dBi": 6.39190292486501,
+          "realized_gain_co_pol_dBi": 6.391887691260535,
+          "realized_gain_cross_pol_dBi": -48.15792105081458,
+          "gain_total_dBi": 6.987183997405148,
+          "gain_co_pol_dBi": 6.987168763800673,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 42.0,
+          "realized_gain_total_dBi": 6.305433899453522,
+          "realized_gain_co_pol_dBi": 6.30541258464403,
+          "realized_gain_cross_pol_dBi": -46.78560531761687,
+          "gain_total_dBi": 6.900714971993659,
+          "gain_co_pol_dBi": 6.900693657184167,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 44.0,
+          "realized_gain_total_dBi": 6.201456309724592,
+          "realized_gain_co_pol_dBi": 6.201428709252897,
+          "realized_gain_cross_pol_dBi": -45.767235560745966,
+          "gain_total_dBi": 6.79673738226473,
+          "gain_co_pol_dBi": 6.796709781793035,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 46.0,
+          "realized_gain_total_dBi": 6.079129588558473,
+          "realized_gain_co_pol_dBi": 6.079097203960192,
+          "realized_gain_cross_pol_dBi": -45.195344574974364,
+          "gain_total_dBi": 6.6744106610986105,
+          "gain_co_pol_dBi": 6.674378276500329,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 48.0,
+          "realized_gain_total_dBi": 5.93723314604412,
+          "realized_gain_co_pol_dBi": 5.937198738883195,
+          "realized_gain_cross_pol_dBi": -45.0741387835147,
+          "gain_total_dBi": 6.532514218584256,
+          "gain_co_pol_dBi": 6.532479811423332,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 50.0,
+          "realized_gain_total_dBi": 5.77414573395677,
+          "realized_gain_co_pol_dBi": 5.774112520373167,
+          "realized_gain_cross_pol_dBi": -45.3905566193846,
+          "gain_total_dBi": 6.369426806496907,
+          "gain_co_pol_dBi": 6.369393592913305,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 52.0,
+          "realized_gain_total_dBi": 5.587906965378597,
+          "realized_gain_co_pol_dBi": 5.587877766921032,
+          "realized_gain_cross_pol_dBi": -46.13635164608837,
+          "gain_total_dBi": 6.183188037918735,
+          "gain_co_pol_dBi": 6.18315883946117,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 54.0,
+          "realized_gain_total_dBi": 5.376353243921544,
+          "realized_gain_co_pol_dBi": 5.376329875941263,
+          "realized_gain_cross_pol_dBi": -47.31528977773617,
+          "gain_total_dBi": 5.9716343164616825,
+          "gain_co_pol_dBi": 5.971610948481399,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 56.0,
+          "realized_gain_total_dBi": 5.13730756148544,
+          "realized_gain_co_pol_dBi": 5.137290607248174,
+          "realized_gain_cross_pol_dBi": -48.94776146224633,
+          "gain_total_dBi": 5.7325886340255785,
+          "gain_co_pol_dBi": 5.732571679788311,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 58.00000000000001,
+          "realized_gain_total_dBi": 4.868795226091561,
+          "realized_gain_co_pol_dBi": 4.868784184549794,
+          "realized_gain_cross_pol_dBi": -51.07875621123837,
+          "gain_total_dBi": 5.464076298631698,
+          "gain_co_pol_dBi": 5.46406525708993,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 59.99999999999999,
+          "realized_gain_total_dBi": 4.5692564325527245,
+          "realized_gain_co_pol_dBi": 4.569250106900837,
+          "realized_gain_cross_pol_dBi": -53.79753696153312,
+          "gain_total_dBi": 5.164537505092862,
+          "gain_co_pol_dBi": 5.164531179440975,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 62.0,
+          "realized_gain_total_dBi": 4.237730443665904,
+          "realized_gain_co_pol_dBi": 4.237727390807626,
+          "realized_gain_cross_pol_dBi": -57.29304775775763,
+          "gain_total_dBi": 4.833011516206042,
+          "gain_co_pol_dBi": 4.833008463347763,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 64.0,
+          "realized_gain_total_dBi": 3.8739926384824437,
+          "realized_gain_co_pol_dBi": 3.8739915240642517,
+          "realized_gain_cross_pol_dBi": -62.03336910768858,
+          "gain_total_dBi": 4.469273711022581,
+          "gain_co_pol_dBi": 4.46927259660439,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 66.0,
+          "realized_gain_total_dBi": 3.478632530614743,
+          "realized_gain_co_pol_dBi": 3.478632303832992,
+          "realized_gain_cross_pol_dBi": -69.34312964247613,
+          "gain_total_dBi": 4.073913603154881,
+          "gain_co_pol_dBi": 4.073913376373129,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 68.0,
+          "realized_gain_total_dBi": 3.053066717962083,
+          "realized_gain_co_pol_dBi": 3.0530666017495376,
+          "realized_gain_cross_pol_dBi": -72.67224633427121,
+          "gain_total_dBi": 3.64834779050222,
+          "gain_co_pol_dBi": 3.648347674289675,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 70.0,
+          "realized_gain_total_dBi": 2.5994853940237146,
+          "realized_gain_co_pol_dBi": 2.599484752305437,
+          "realized_gain_cross_pol_dBi": -65.7049139551499,
+          "gain_total_dBi": 3.1947664665638524,
+          "gain_co_pol_dBi": 3.1947658248455744,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 72.0,
+          "realized_gain_total_dBi": 2.120735165621423,
+          "realized_gain_co_pol_dBi": 2.1207333440834972,
+          "realized_gain_cross_pol_dBi": -61.652726678604296,
+          "gain_total_dBi": 2.7160162381615605,
+          "gain_co_pol_dBi": 2.716014416623635,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 74.0,
+          "realized_gain_total_dBi": 1.6201453718378336,
+          "realized_gain_co_pol_dBi": 1.6201416069592227,
+          "realized_gain_cross_pol_dBi": -59.000189844589855,
+          "gain_total_dBi": 2.2154264443779708,
+          "gain_co_pol_dBi": 2.21542267949936,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 76.0,
+          "realized_gain_total_dBi": 1.1013103963757351,
+          "realized_gain_co_pol_dBi": 1.1013038531121544,
+          "realized_gain_cross_pol_dBi": -57.11859183641161,
+          "gain_total_dBi": 1.6965914689158716,
+          "gain_co_pol_dBi": 1.6965849256522918,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 78.0,
+          "realized_gain_total_dBi": 0.5678462591676527,
+          "realized_gain_co_pol_dBi": 0.567836201661543,
+          "realized_gain_cross_pol_dBi": -55.78509883193367,
+          "gain_total_dBi": 1.1631273317077904,
+          "gain_co_pol_dBi": 1.1631172742016802,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 80.0,
+          "realized_gain_total_dBi": 0.02314470225163095,
+          "realized_gain_co_pol_dBi": 0.023130741030069582,
+          "realized_gain_cross_pol_dBi": -54.90547119874192,
+          "gain_total_dBi": 0.618425774791768,
+          "gain_co_pol_dBi": 0.6184118135702064,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 82.0,
+          "realized_gain_total_dBi": -0.5298499612953284,
+          "realized_gain_co_pol_dBi": -0.529867648388479,
+          "realized_gain_cross_pol_dBi": -54.43113728702712,
+          "gain_total_dBi": 0.06543111124480885,
+          "gain_co_pol_dBi": 0.0654134241516583,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 84.0,
+          "realized_gain_total_dBi": -1.0888185861568427,
+          "realized_gain_co_pol_dBi": -1.0888391765074015,
+          "realized_gain_cross_pol_dBi": -54.330034587038966,
+          "gain_total_dBi": -0.4935375136167048,
+          "gain_co_pol_dBi": -0.49355810396726385,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 86.0,
+          "realized_gain_total_dBi": -1.6521846960982494,
+          "realized_gain_co_pol_dBi": -1.652206880432407,
+          "realized_gain_cross_pol_dBi": -54.56957491855114,
+          "gain_total_dBi": -1.056903623558112,
+          "gain_co_pol_dBi": -1.0569258078922696,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 88.0,
+          "realized_gain_total_dBi": -2.2191685510041843,
+          "realized_gain_co_pol_dBi": -2.2191909604511686,
+          "realized_gain_cross_pol_dBi": -55.09271147655091,
+          "gain_total_dBi": -1.6238874784640467,
+          "gain_co_pol_dBi": -1.6239098879110307,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 90.0,
+          "realized_gain_total_dBi": -2.789786923347686,
+          "realized_gain_co_pol_dBi": -2.7898087855134235,
+          "realized_gain_cross_pol_dBi": -55.77070914368187,
+          "gain_total_dBi": -2.194505850807549,
+          "gain_co_pol_dBi": -2.194527712973286,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 92.0,
+          "realized_gain_total_dBi": -3.3648171618785563,
+          "realized_gain_co_pol_dBi": -3.3648390828716037,
+          "realized_gain_cross_pol_dBi": -56.334068992094075,
+          "gain_total_dBi": -2.769536089338419,
+          "gain_co_pol_dBi": -2.769558010331466,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 94.0,
+          "realized_gain_total_dBi": -3.9457480131307814,
+          "realized_gain_co_pol_dBi": -3.9457727505091027,
+          "realized_gain_cross_pol_dBi": -56.39006678475671,
+          "gain_total_dBi": -3.3504669405906444,
+          "gain_co_pol_dBi": -3.3504916779689657,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 96.0,
+          "realized_gain_total_dBi": -4.534737401110658,
+          "realized_gain_co_pol_dBi": -4.534770501340471,
+          "realized_gain_cross_pol_dBi": -55.714286973800064,
+          "gain_total_dBi": -3.9394563285705213,
+          "gain_co_pol_dBi": -3.9394894288003335,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 98.0,
+          "realized_gain_total_dBi": -5.134590369389819,
+          "realized_gain_co_pol_dBi": -5.134640588550515,
+          "realized_gain_cross_pol_dBi": -54.50376409056094,
+          "gain_total_dBi": -4.539309296849682,
+          "gain_co_pol_dBi": -4.539359516010377,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 100.0,
+          "realized_gain_total_dBi": -5.74876131803819,
+          "realized_gain_co_pol_dBi": -5.7488408119534995,
+          "realized_gain_cross_pol_dBi": -53.12330529994085,
+          "gain_total_dBi": -5.153480245498051,
+          "gain_co_pol_dBi": -5.153559739413362,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 102.0,
+          "realized_gain_total_dBi": -6.381376133010336,
+          "realized_gain_co_pol_dBi": -6.381500474701784,
+          "realized_gain_cross_pol_dBi": -51.81311370788591,
+          "gain_total_dBi": -5.786095060470197,
+          "gain_co_pol_dBi": -5.786219402161646,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 104.0,
+          "realized_gain_total_dBi": -7.037263197512963,
+          "realized_gain_co_pol_dBi": -7.037451340521042,
+          "realized_gain_cross_pol_dBi": -50.67031954812579,
+          "gain_total_dBi": -6.441982124972826,
+          "gain_co_pol_dBi": -6.442170267980904,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 106.0,
+          "realized_gain_total_dBi": -7.72197681931318,
+          "realized_gain_co_pol_dBi": -7.722251167268828,
+          "realized_gain_cross_pol_dBi": -49.71693982235764,
+          "gain_total_dBi": -7.126695746773043,
+          "gain_co_pol_dBi": -7.126970094728691,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 108.0,
+          "realized_gain_total_dBi": -8.441788500928224,
+          "realized_gain_co_pol_dBi": -8.442175268894388,
+          "realized_gain_cross_pol_dBi": -48.94532002938335,
+          "gain_total_dBi": -7.846507428388087,
+          "gain_co_pol_dBi": -7.846894196354252,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 110.0,
+          "realized_gain_total_dBi": -9.203602577080629,
+          "realized_gain_co_pol_dBi": -9.204132649254301,
+          "realized_gain_cross_pol_dBi": -48.33836065965849,
+          "gain_total_dBi": -8.608321504540491,
+          "gain_co_pol_dBi": -8.608851576714166,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 112.0,
+          "realized_gain_total_dBi": -10.014707804274341,
+          "realized_gain_co_pol_dBi": -10.015418317627717,
+          "realized_gain_cross_pol_dBi": -47.877183724492454,
+          "gain_total_dBi": -9.419426731734204,
+          "gain_co_pol_dBi": -9.420137245087577,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 114.0,
+          "realized_gain_total_dBi": -10.882177292159716,
+          "realized_gain_co_pol_dBi": -10.883114199761765,
+          "realized_gain_cross_pol_dBi": -47.54352122233085,
+          "gain_total_dBi": -10.286896219619578,
+          "gain_co_pol_dBi": -10.287833127221628,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 116.00000000000001,
+          "realized_gain_total_dBi": -11.811523838347298,
+          "realized_gain_co_pol_dBi": -11.812745648280634,
+          "realized_gain_cross_pol_dBi": -47.31994132567606,
+          "gain_total_dBi": -11.216242765807161,
+          "gain_co_pol_dBi": -11.217464575740497,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 118.00000000000001,
+          "realized_gain_total_dBi": -12.803819910578477,
+          "realized_gain_co_pol_dBi": -12.805402345207103,
+          "realized_gain_cross_pol_dBi": -47.18919643606979,
+          "gain_total_dBi": -12.20853883803834,
+          "gain_co_pol_dBi": -12.210121272666965,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 119.99999999999999,
+          "realized_gain_total_dBi": -13.849813469481923,
+          "realized_gain_co_pol_dBi": -13.851853010927993,
+          "realized_gain_cross_pol_dBi": -47.133350961724865,
+          "gain_total_dBi": -13.254532396941785,
+          "gain_co_pol_dBi": -13.256571938387854,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 121.99999999999999,
+          "realized_gain_total_dBi": -14.918813629318365,
+          "realized_gain_co_pol_dBi": -14.92142259955324,
+          "realized_gain_cross_pol_dBi": -47.13326991848061,
+          "gain_total_dBi": -14.323532556778227,
+          "gain_co_pol_dBi": -14.326141527013101,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 124.0,
+          "realized_gain_total_dBi": -15.94100703873978,
+          "realized_gain_co_pol_dBi": -15.944281425357946,
+          "realized_gain_cross_pol_dBi": -47.16918767462339,
+          "gain_total_dBi": -15.345725966199645,
+          "gain_co_pol_dBi": -15.34900035281781,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 126.0,
+          "realized_gain_total_dBi": -16.790398984529933,
+          "realized_gain_co_pol_dBi": -16.794331851081246,
+          "realized_gain_cross_pol_dBi": -47.22311627913966,
+          "gain_total_dBi": -16.195117911989794,
+          "gain_co_pol_dBi": -16.199050778541107,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 128.0,
+          "realized_gain_total_dBi": -17.298548391832423,
+          "realized_gain_co_pol_dBi": -17.302908699846245,
+          "realized_gain_cross_pol_dBi": -47.28339978563363,
+          "gain_total_dBi": -16.703267319292287,
+          "gain_co_pol_dBi": -16.70762762730611,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 130.0,
+          "realized_gain_total_dBi": -17.336842441457012,
+          "realized_gain_co_pol_dBi": -17.341173827344015,
+          "realized_gain_cross_pol_dBi": -47.35058229607616,
+          "gain_total_dBi": -16.741561368916877,
+          "gain_co_pol_dBi": -16.74589275480388,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 132.0,
+          "realized_gain_total_dBi": -16.91862967253008,
+          "realized_gain_co_pol_dBi": -16.922480784035084,
+          "realized_gain_cross_pol_dBi": -47.44253726541761,
+          "gain_total_dBi": -16.323348599989945,
+          "gain_co_pol_dBi": -16.327199711494945,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 134.0,
+          "realized_gain_total_dBi": -16.19062912718363,
+          "realized_gain_co_pol_dBi": -16.193771931980883,
+          "realized_gain_cross_pol_dBi": -47.596869473915895,
+          "gain_total_dBi": -15.595348054643495,
+          "gain_co_pol_dBi": -15.598490859440746,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 136.0,
+          "realized_gain_total_dBi": -15.325834306928034,
+          "realized_gain_co_pol_dBi": -15.328252142241666,
+          "realized_gain_cross_pol_dBi": -47.87061911781015,
+          "gain_total_dBi": -14.730553234387898,
+          "gain_co_pol_dBi": -14.73297106970153,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 138.0,
+          "realized_gain_total_dBi": -14.449189407311584,
+          "realized_gain_co_pol_dBi": -14.45096270710419,
+          "realized_gain_cross_pol_dBi": -48.340097507274855,
+          "gain_total_dBi": -13.853908334771447,
+          "gain_co_pol_dBi": -13.855681634564053,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 140.0,
+          "realized_gain_total_dBi": -13.629871499253364,
+          "realized_gain_co_pol_dBi": -13.631102456884342,
+          "realized_gain_cross_pol_dBi": -49.105899026901874,
+          "gain_total_dBi": -13.034590426713226,
+          "gain_co_pol_dBi": -13.035821384344203,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 142.0,
+          "realized_gain_total_dBi": -12.899775916306218,
+          "realized_gain_co_pol_dBi": -12.900564171621022,
+          "realized_gain_cross_pol_dBi": -50.31134407443285,
+          "gain_total_dBi": -12.304494843766081,
+          "gain_co_pol_dBi": -12.305283099080885,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 144.0,
+          "realized_gain_total_dBi": -12.271159777942916,
+          "realized_gain_co_pol_dBi": -12.271601753519448,
+          "realized_gain_cross_pol_dBi": -52.19524116688066,
+          "gain_total_dBi": -11.675878705402777,
+          "gain_co_pol_dBi": -11.67632068097931,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 146.0,
+          "realized_gain_total_dBi": -11.747875326351743,
+          "realized_gain_co_pol_dBi": -11.748068746388508,
+          "realized_gain_cross_pol_dBi": -55.26080053395921,
+          "gain_total_dBi": -11.152594253811605,
+          "gain_co_pol_dBi": -11.152787673848373,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 148.0,
+          "realized_gain_total_dBi": -11.331729353028566,
+          "realized_gain_co_pol_dBi": -11.331775383826129,
+          "realized_gain_cross_pol_dBi": -61.079110483052965,
+          "gain_total_dBi": -10.736448280488428,
+          "gain_co_pol_dBi": -10.736494311285991,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 150.0,
+          "realized_gain_total_dBi": -11.025984555074803,
+          "realized_gain_co_pol_dBi": -11.025985694605662,
+          "realized_gain_cross_pol_dBi": -76.83656733109585,
+          "gain_total_dBi": -10.430703482534668,
+          "gain_co_pol_dBi": -10.430704622065525,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 152.0,
+          "realized_gain_total_dBi": -10.837275658713452,
+          "realized_gain_co_pol_dBi": -10.837330204527582,
+          "realized_gain_cross_pol_dBi": -59.84753176209382,
+          "gain_total_dBi": -10.241994586173316,
+          "gain_co_pol_dBi": -10.242049131987443,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 154.0,
+          "realized_gain_total_dBi": -10.776674530224001,
+          "realized_gain_co_pol_dBi": -10.776869688456234,
+          "realized_gain_cross_pol_dBi": -54.250746466320756,
+          "gain_total_dBi": -10.181393457683862,
+          "gain_co_pol_dBi": -10.181588615916098,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 156.0,
+          "realized_gain_total_dBi": -10.860412614851874,
+          "realized_gain_co_pol_dBi": -10.860818537264871,
+          "realized_gain_cross_pol_dBi": -51.15402837211295,
+          "gain_total_dBi": -10.265131542311739,
+          "gain_co_pol_dBi": -10.265537464724733,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 158.0,
+          "realized_gain_total_dBi": -11.110731989872157,
+          "realized_gain_co_pol_dBi": -11.111398508428973,
+          "realized_gain_cross_pol_dBi": -49.25078590500511,
+          "gain_total_dBi": -10.515450917332021,
+          "gain_co_pol_dBi": -10.516117435888837,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 160.0,
+          "realized_gain_total_dBi": -11.557400839174612,
+          "realized_gain_co_pol_dBi": -11.558357856920367,
+          "realized_gain_cross_pol_dBi": -48.12652254354844,
+          "gain_total_dBi": -10.962119766634475,
+          "gain_co_pol_dBi": -10.963076784380227,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 162.0,
+          "realized_gain_total_dBi": -12.240587543134858,
+          "realized_gain_co_pol_dBi": -12.241849509765583,
+          "realized_gain_cross_pol_dBi": -47.60858291094535,
+          "gain_total_dBi": -11.64530647059472,
+          "gain_co_pol_dBi": -11.646568437225444,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 164.0,
+          "realized_gain_total_dBi": -13.216067201302524,
+          "realized_gain_co_pol_dBi": -13.217642488741104,
+          "realized_gain_cross_pol_dBi": -47.621099834871,
+          "gain_total_dBi": -12.620786128762386,
+          "gain_co_pol_dBi": -12.622361416200965,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 166.0,
+          "realized_gain_total_dBi": -14.563885461161107,
+          "realized_gain_co_pol_dBi": -14.565793862634973,
+          "realized_gain_cross_pol_dBi": -48.13598530701987,
+          "gain_total_dBi": -13.96860438862097,
+          "gain_co_pol_dBi": -13.970512790094833,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 168.0,
+          "realized_gain_total_dBi": -16.39886163560525,
+          "realized_gain_co_pol_dBi": -16.40117062319956,
+          "realized_gain_cross_pol_dBi": -49.143643195712635,
+          "gain_total_dBi": -15.803580563065111,
+          "gain_co_pol_dBi": -15.805889550659426,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 170.0,
+          "realized_gain_total_dBi": -18.852641620195726,
+          "realized_gain_co_pol_dBi": -18.855547554148018,
+          "realized_gain_cross_pol_dBi": -50.59908022731956,
+          "gain_total_dBi": -18.257360547655587,
+          "gain_co_pol_dBi": -18.260266481607882,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 172.0,
+          "realized_gain_total_dBi": -21.765115127591802,
+          "realized_gain_co_pol_dBi": -21.768994745731767,
+          "realized_gain_cross_pol_dBi": -52.2570080922769,
+          "gain_total_dBi": -21.169834055051666,
+          "gain_co_pol_dBi": -21.173713673191628,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 174.0,
+          "realized_gain_total_dBi": -23.124488493679202,
+          "realized_gain_co_pol_dBi": -23.128606879718063,
+          "realized_gain_cross_pol_dBi": -53.35712010709319,
+          "gain_total_dBi": -22.529207421139063,
+          "gain_co_pol_dBi": -22.533325807177924,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 176.0,
+          "realized_gain_total_dBi": -20.85987337661685,
+          "realized_gain_co_pol_dBi": -20.86251230934924,
+          "realized_gain_cross_pol_dBi": -53.02475268922958,
+          "gain_total_dBi": -20.26459230407671,
+          "gain_co_pol_dBi": -20.2672312368091,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 178.0,
+          "realized_gain_total_dBi": -17.795663730668927,
+          "realized_gain_co_pol_dBi": -17.797438205623113,
+          "realized_gain_cross_pol_dBi": -51.68369531213283,
+          "gain_total_dBi": -17.200382658128788,
+          "gain_co_pol_dBi": -17.202157133082977,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 180.0,
+          "realized_gain_total_dBi": -15.311168536433296,
+          "realized_gain_co_pol_dBi": -15.312545051112028,
+          "realized_gain_cross_pol_dBi": -50.30189141923287,
+          "gain_total_dBi": -14.71588746389316,
+          "gain_co_pol_dBi": -14.71726397857189,
+          "source_phi_deg": 0
+        },
+        {
+          "planar_angle_deg": 182.0,
+          "realized_gain_total_dBi": -13.42195796128552,
+          "realized_gain_co_pol_dBi": -13.42307466828862,
+          "realized_gain_cross_pol_dBi": -49.3209670188595,
+          "gain_total_dBi": -12.826676888745382,
+          "gain_co_pol_dBi": -12.827793595748481,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 184.0,
+          "realized_gain_total_dBi": -11.99619311097613,
+          "realized_gain_co_pol_dBi": -11.997088029277574,
+          "realized_gain_cross_pol_dBi": -48.85664977873036,
+          "gain_total_dBi": -11.400912038435994,
+          "gain_co_pol_dBi": -11.401806956737436,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 186.0,
+          "realized_gain_total_dBi": -10.932995662318874,
+          "realized_gain_co_pol_dBi": -10.933681137853132,
+          "realized_gain_cross_pol_dBi": -48.95126192136192,
+          "gain_total_dBi": -10.337714589778734,
+          "gain_co_pol_dBi": -10.338400065312994,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 188.0,
+          "realized_gain_total_dBi": -10.16611478366626,
+          "realized_gain_co_pol_dBi": -10.166601405500575,
+          "realized_gain_cross_pol_dBi": -49.67228529069378,
+          "gain_total_dBi": -9.570833711126122,
+          "gain_co_pol_dBi": -9.571320332960436,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 190.0,
+          "realized_gain_total_dBi": -9.653512360806353,
+          "realized_gain_co_pol_dBi": -9.653818315415633,
+          "realized_gain_cross_pol_dBi": -51.17493844689783,
+          "gain_total_dBi": -9.058231288266215,
+          "gain_co_pol_dBi": -9.058537242875497,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 192.0,
+          "realized_gain_total_dBi": -9.3699298501261,
+          "realized_gain_co_pol_dBi": -9.370085325425952,
+          "realized_gain_cross_pol_dBi": -53.83123666982924,
+          "gain_total_dBi": -8.774648777585963,
+          "gain_co_pol_dBi": -8.774804252885813,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 194.0,
+          "realized_gain_total_dBi": -9.302702722079149,
+          "realized_gain_co_pol_dBi": -9.302752059887705,
+          "realized_gain_cross_pol_dBi": -58.74877194918811,
+          "gain_total_dBi": -8.70742164953901,
+          "gain_co_pol_dBi": -8.707470987347568,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 196.0,
+          "realized_gain_total_dBi": -9.449818780614903,
+          "realized_gain_co_pol_dBi": -9.4498212807775,
+          "realized_gain_cross_pol_dBi": -71.84798060435563,
+          "gain_total_dBi": -8.854537708074764,
+          "gain_co_pol_dBi": -8.854540208237363,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 198.0,
+          "realized_gain_total_dBi": -9.819630774688783,
+          "realized_gain_co_pol_dBi": -9.819660834666232,
+          "realized_gain_cross_pol_dBi": -61.41760241328938,
+          "gain_total_dBi": -9.224349702148643,
+          "gain_co_pol_dBi": -9.224379762126095,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 200.0,
+          "realized_gain_total_dBi": -10.432104310635635,
+          "realized_gain_co_pol_dBi": -10.432252114843974,
+          "realized_gain_cross_pol_dBi": -55.11315332918927,
+          "gain_total_dBi": -9.836823238095496,
+          "gain_co_pol_dBi": -9.836971042303837,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 202.0,
+          "realized_gain_total_dBi": -11.321878716862395,
+          "realized_gain_co_pol_dBi": -11.322253995910561,
+          "realized_gain_cross_pol_dBi": -51.9563662838128,
+          "gain_total_dBi": -10.726597644322256,
+          "gain_co_pol_dBi": -10.726972923370424,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 204.0,
+          "realized_gain_total_dBi": -12.543568449950854,
+          "realized_gain_co_pol_dBi": -12.54431267360927,
+          "realized_gain_cross_pol_dBi": -50.20474895085737,
+          "gain_total_dBi": -11.948287377410718,
+          "gain_co_pol_dBi": -11.949031601069134,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 206.0,
+          "realized_gain_total_dBi": -14.178055384438009,
+          "realized_gain_co_pol_dBi": -14.179374032886646,
+          "realized_gain_cross_pol_dBi": -49.35526752327955,
+          "gain_total_dBi": -13.582774311897872,
+          "gain_co_pol_dBi": -13.584092960346506,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 208.0,
+          "realized_gain_total_dBi": -16.32402980081086,
+          "realized_gain_co_pol_dBi": -16.326264203769473,
+          "realized_gain_cross_pol_dBi": -49.21137508989044,
+          "gain_total_dBi": -15.72874872827072,
+          "gain_co_pol_dBi": -15.730983131229333,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 210.0,
+          "realized_gain_total_dBi": -18.958408042643796,
+          "realized_gain_co_pol_dBi": -18.962075269327986,
+          "realized_gain_cross_pol_dBi": -49.694707079352526,
+          "gain_total_dBi": -18.363126970103657,
+          "gain_co_pol_dBi": -18.36679419678785,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 212.0,
+          "realized_gain_total_dBi": -21.10749156062578,
+          "realized_gain_co_pol_dBi": -21.112171117880123,
+          "realized_gain_cross_pol_dBi": -50.78562658981784,
+          "gain_total_dBi": -20.512210488085643,
+          "gain_co_pol_dBi": -20.51689004533999,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 214.0,
+          "realized_gain_total_dBi": -20.33744324068296,
+          "realized_gain_co_pol_dBi": -20.340089184277854,
+          "realized_gain_cross_pol_dBi": -52.49080343987298,
+          "gain_total_dBi": -19.74216216814282,
+          "gain_co_pol_dBi": -19.744808111737715,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 216.0,
+          "realized_gain_total_dBi": -17.579659374169225,
+          "realized_gain_co_pol_dBi": -17.58048579059942,
+          "realized_gain_cross_pol_dBi": -54.78592625967187,
+          "gain_total_dBi": -16.984378301629086,
+          "gain_co_pol_dBi": -16.985204718059283,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 218.0,
+          "realized_gain_total_dBi": -14.942813292498073,
+          "realized_gain_co_pol_dBi": -14.943057871845173,
+          "realized_gain_cross_pol_dBi": -57.436580881405575,
+          "gain_total_dBi": -14.347532219957937,
+          "gain_co_pol_dBi": -14.347776799305036,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 220.0,
+          "realized_gain_total_dBi": -12.824112563713681,
+          "realized_gain_co_pol_dBi": -12.82420240299691,
+          "realized_gain_cross_pol_dBi": -59.667337813340566,
+          "gain_total_dBi": -12.228831491173544,
+          "gain_co_pol_dBi": -12.228921330456771,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 222.0,
+          "realized_gain_total_dBi": -11.149135866223245,
+          "realized_gain_co_pol_dBi": -11.149184143794042,
+          "realized_gain_cross_pol_dBi": -60.68954902430309,
+          "gain_total_dBi": -10.553854793683108,
+          "gain_co_pol_dBi": -10.553903071253906,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 224.0,
+          "realized_gain_total_dBi": -9.813498628427599,
+          "realized_gain_co_pol_dBi": -9.813530206764833,
+          "realized_gain_cross_pol_dBi": -61.197464946559805,
+          "gain_total_dBi": -9.21821755588746,
+          "gain_co_pol_dBi": -9.218249134224695,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 226.0,
+          "realized_gain_total_dBi": -8.737711655009463,
+          "realized_gain_co_pol_dBi": -8.737730056070854,
+          "realized_gain_cross_pol_dBi": -62.46713522574765,
+          "gain_total_dBi": -8.142430582469323,
+          "gain_co_pol_dBi": -8.142448983530716,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 228.0,
+          "realized_gain_total_dBi": -7.864750007026492,
+          "realized_gain_co_pol_dBi": -7.864757339125157,
+          "realized_gain_cross_pol_dBi": -65.5903137813148,
+          "gain_total_dBi": -7.269468934486354,
+          "gain_co_pol_dBi": -7.269476266585019,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 230.0,
+          "realized_gain_total_dBi": -7.1531109174371466,
+          "realized_gain_co_pol_dBi": -7.153112477203512,
+          "realized_gain_cross_pol_dBi": -71.60035929777818,
+          "gain_total_dBi": -6.557829844897009,
+          "gain_co_pol_dBi": -6.557831404663376,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 232.0,
+          "realized_gain_total_dBi": -6.571692689455827,
+          "realized_gain_co_pol_dBi": -6.571695905276219,
+          "realized_gain_cross_pol_dBi": -67.87661956392004,
+          "gain_total_dBi": -5.97641161691569,
+          "gain_co_pol_dBi": -5.976414832736082,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 234.0,
+          "realized_gain_total_dBi": -6.096458922189505,
+          "realized_gain_co_pol_dBi": -6.09647050975727,
+          "realized_gain_cross_pol_dBi": -61.83438495941758,
+          "gain_total_dBi": -5.501177849649368,
+          "gain_co_pol_dBi": -5.501189437217134,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 236.0,
+          "realized_gain_total_dBi": -5.708271581361649,
+          "realized_gain_co_pol_dBi": -5.7082949667651475,
+          "realized_gain_cross_pol_dBi": -58.39667770972865,
+          "gain_total_dBi": -5.112990508821512,
+          "gain_co_pol_dBi": -5.11301389422501,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 238.0,
+          "realized_gain_total_dBi": -5.391441523909006,
+          "realized_gain_co_pol_dBi": -5.3914756618898885,
+          "realized_gain_cross_pol_dBi": -56.43692339732762,
+          "gain_total_dBi": -4.796160451368868,
+          "gain_co_pol_dBi": -4.79619458934975,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 240.0,
+          "realized_gain_total_dBi": -5.132726172330489,
+          "realized_gain_co_pol_dBi": -5.13276611080167,
+          "realized_gain_cross_pol_dBi": -55.496674891251565,
+          "gain_total_dBi": -4.537445099790352,
+          "gain_co_pol_dBi": -4.537485038261532,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 242.0,
+          "realized_gain_total_dBi": -4.920622734683834,
+          "realized_gain_co_pol_dBi": -4.920661590902221,
+          "realized_gain_cross_pol_dBi": -55.40387996187543,
+          "gain_total_dBi": -4.325341662143696,
+          "gain_co_pol_dBi": -4.325380518362085,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 244.0,
+          "realized_gain_total_dBi": -4.74487433024541,
+          "realized_gain_co_pol_dBi": -4.744905873248792,
+          "realized_gain_cross_pol_dBi": -56.13370278959771,
+          "gain_total_dBi": -4.149593257705272,
+          "gain_co_pol_dBi": -4.149624800708654,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 246.0,
+          "realized_gain_total_dBi": -4.596143207312202,
+          "realized_gain_co_pol_dBi": -4.596164097231159,
+          "realized_gain_cross_pol_dBi": -57.77462921403415,
+          "gain_total_dBi": -4.000862134772064,
+          "gain_co_pol_dBi": -4.000883024691022,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 248.0,
+          "realized_gain_total_dBi": -4.465822308060872,
+          "realized_gain_co_pol_dBi": -4.465833239547965,
+          "realized_gain_cross_pol_dBi": -60.45687842332079,
+          "gain_total_dBi": -3.8705412355207347,
+          "gain_co_pol_dBi": -3.870552167007827,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 250.0,
+          "realized_gain_total_dBi": -4.345961818284316,
+          "realized_gain_co_pol_dBi": -4.345967254062956,
+          "realized_gain_cross_pol_dBi": -63.37119002045745,
+          "gain_total_dBi": -3.7506807457441784,
+          "gain_co_pol_dBi": -3.7506861815228194,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 252.0,
+          "realized_gain_total_dBi": -4.229286426509472,
+          "realized_gain_co_pol_dBi": -4.229293114032098,
+          "realized_gain_cross_pol_dBi": -62.35448023959062,
+          "gain_total_dBi": -3.634005353969335,
+          "gain_co_pol_dBi": -3.6340120414919608,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 254.0,
+          "realized_gain_total_dBi": -4.109275615164461,
+          "realized_gain_co_pol_dBi": -4.10929047026828,
+          "realized_gain_cross_pol_dBi": -58.768369242654316,
+          "gain_total_dBi": -3.5139945426243235,
+          "gain_co_pol_dBi": -3.514009397728142,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 256.0,
+          "realized_gain_total_dBi": -3.980276274108378,
+          "realized_gain_co_pol_dBi": -3.980304363001018,
+          "realized_gain_cross_pol_dBi": -55.87278724984775,
+          "gain_total_dBi": -3.3849952015682403,
+          "gain_co_pol_dBi": -3.3850232904608806,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 258.0,
+          "realized_gain_total_dBi": -3.8376164173812355,
+          "realized_gain_co_pol_dBi": -3.8376596464951067,
+          "realized_gain_cross_pol_dBi": -53.857717812123404,
+          "gain_total_dBi": -3.242335344841098,
+          "gain_co_pol_dBi": -3.2423785739549693,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 260.0,
+          "realized_gain_total_dBi": -3.6776921612124225,
+          "realized_gain_co_pol_dBi": -3.677748972300075,
+          "realized_gain_cross_pol_dBi": -52.511232640255855,
+          "gain_total_dBi": -3.082411088672285,
+          "gain_co_pol_dBi": -3.0824678997599375,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 262.0,
+          "realized_gain_total_dBi": -3.4980076801983113,
+          "realized_gain_co_pol_dBi": -3.498073687475064,
+          "realized_gain_cross_pol_dBi": -51.67996564155495,
+          "gain_total_dBi": -2.9027266076581744,
+          "gain_co_pol_dBi": -2.9027926149349264,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 264.0,
+          "realized_gain_total_dBi": -3.297158604820401,
+          "realized_gain_co_pol_dBi": -3.2972278401239077,
+          "realized_gain_cross_pol_dBi": -51.271760331817845,
+          "gain_total_dBi": -2.701877532280263,
+          "gain_co_pol_dBi": -2.7019467675837703,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 266.0,
+          "realized_gain_total_dBi": -3.0747610910705827,
+          "realized_gain_co_pol_dBi": -3.074827418249459,
+          "realized_gain_cross_pol_dBi": -51.235722111137136,
+          "gain_total_dBi": -2.4794800185304453,
+          "gain_co_pol_dBi": -2.4795463457093216,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 268.0,
+          "realized_gain_total_dBi": -2.8313388347686375,
+          "realized_gain_co_pol_dBi": -2.8313971505958015,
+          "realized_gain_cross_pol_dBi": -51.55134670436812,
+          "gain_total_dBi": -2.2360577622285,
+          "gain_co_pol_dBi": -2.2361160780556637,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 270.0,
+          "realized_gain_total_dBi": -2.5681862119379923,
+          "realized_gain_co_pol_dBi": -2.5682332037385476,
+          "realized_gain_cross_pol_dBi": -52.225831961606914,
+          "gain_total_dBi": -1.9729051393978554,
+          "gain_co_pol_dBi": -1.9729521311984097,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 272.0,
+          "realized_gain_total_dBi": -2.2872263052978132,
+          "realized_gain_co_pol_dBi": -2.2872607065255863,
+          "realized_gain_cross_pol_dBi": -53.299347191371844,
+          "gain_total_dBi": -1.6919452327576754,
+          "gain_co_pol_dBi": -1.6919796339854487,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 274.0,
+          "realized_gain_total_dBi": -1.990878258392047,
+          "realized_gain_co_pol_dBi": -1.9909006758561785,
+          "realized_gain_cross_pol_dBi": -54.86286774482692,
+          "gain_total_dBi": -1.3955971858519094,
+          "gain_co_pol_dBi": -1.3956196033160408,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 276.0,
+          "realized_gain_total_dBi": -1.6819410375506851,
+          "realized_gain_co_pol_dBi": -1.6819534958683502,
+          "realized_gain_cross_pol_dBi": -57.105196375737194,
+          "gain_total_dBi": -1.086659965010547,
+          "gain_co_pol_dBi": -1.0866724233282123,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 278.0,
+          "realized_gain_total_dBi": -1.363492846817595,
+          "realized_gain_co_pol_dBi": -1.3634982117182102,
+          "realized_gain_cross_pol_dBi": -60.44572183158829,
+          "gain_total_dBi": -0.7682117742774576,
+          "gain_co_pol_dBi": -0.7682171391780724,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 280.0,
+          "realized_gain_total_dBi": -1.0387995358555266,
+          "realized_gain_co_pol_dBi": -1.0388009546635235,
+          "realized_gain_cross_pol_dBi": -65.89740708272794,
+          "gain_total_dBi": -0.4435184633153893,
+          "gain_co_pol_dBi": -0.4435198821233859,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 282.0,
+          "realized_gain_total_dBi": -0.7112228867549315,
+          "realized_gain_co_pol_dBi": -0.7112233390794563,
+          "realized_gain_cross_pol_dBi": -70.53456486159976,
+          "gain_total_dBi": -0.11594181421479428,
+          "gain_co_pol_dBi": -0.11594226653931913,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 284.0,
+          "realized_gain_total_dBi": -0.38412096262204076,
+          "realized_gain_co_pol_dBi": -0.384122961630463,
+          "realized_gain_cross_pol_dBi": -63.75381883692275,
+          "gain_total_dBi": 0.21116010991809628,
+          "gain_co_pol_dBi": 0.21115811090967457,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 286.0,
+          "realized_gain_total_dBi": -0.060736923373170784,
+          "realized_gain_co_pol_dBi": -0.060742360417403475,
+          "realized_gain_cross_pol_dBi": -59.08495409257954,
+          "gain_total_dBi": 0.5345441491669664,
+          "gain_co_pol_dBi": 0.534538712122734,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 288.0,
+          "realized_gain_total_dBi": 0.2559216515105082,
+          "realized_gain_co_pol_dBi": 0.25591155836661506,
+          "realized_gain_cross_pol_dBi": -56.081661860065566,
+          "gain_total_dBi": 0.8512027240506453,
+          "gain_co_pol_dBi": 0.8511926309067528,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 290.0,
+          "realized_gain_total_dBi": 0.5632054725869222,
+          "realized_gain_co_pol_dBi": 0.5631901758558238,
+          "realized_gain_cross_pol_dBi": -53.96865896624655,
+          "gain_total_dBi": 1.1584865451270594,
+          "gain_co_pol_dBi": 1.1584712483959612,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 292.0,
+          "realized_gain_total_dBi": 0.8589368687806349,
+          "realized_gain_co_pol_dBi": 0.8589164723768903,
+          "realized_gain_cross_pol_dBi": -52.423380440463426,
+          "gain_total_dBi": 1.4542179413207725,
+          "gain_co_pol_dBi": 1.4541975449170272,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 294.0,
+          "realized_gain_total_dBi": 1.141500501253526,
+          "realized_gain_co_pol_dBi": 1.1414757354088432,
+          "realized_gain_cross_pol_dBi": -51.29782354520917,
+          "gain_total_dBi": 1.736781573793664,
+          "gain_co_pol_dBi": 1.7367568079489808,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 296.0,
+          "realized_gain_total_dBi": 1.409898689440385,
+          "realized_gain_co_pol_dBi": 1.4098708608175639,
+          "realized_gain_cross_pol_dBi": -50.52304119206795,
+          "gain_total_dBi": 2.0051797619805223,
+          "gain_co_pol_dBi": 2.005151933357701,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 298.0,
+          "realized_gain_total_dBi": 1.663761178394727,
+          "realized_gain_co_pol_dBi": 1.663732059358226,
+          "realized_gain_cross_pol_dBi": -50.07232648610498,
+          "gain_total_dBi": 2.2590422509348644,
+          "gain_co_pol_dBi": 2.2590131318983637,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 300.0,
+          "realized_gain_total_dBi": 1.9033037150907894,
+          "realized_gain_co_pol_dBi": 1.9032753418607653,
+          "realized_gain_cross_pol_dBi": -49.945465795162306,
+          "gain_total_dBi": 2.4985847876309264,
+          "gain_co_pol_dBi": 2.4985564144009027,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 302.0,
+          "realized_gain_total_dBi": 2.12923602995098,
+          "realized_gain_co_pol_dBi": 2.1292104095054256,
+          "realized_gain_cross_pol_dBi": -50.16275311232417,
+          "gain_total_dBi": 2.7245171024911174,
+          "gain_co_pol_dBi": 2.724491482045563,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 304.0,
+          "realized_gain_total_dBi": 2.342627266592177,
+          "realized_gain_co_pol_dBi": 2.3426060362304497,
+          "realized_gain_cross_pol_dBi": -50.76565252317559,
+          "gain_total_dBi": 2.9379083391323144,
+          "gain_co_pol_dBi": 2.937887108770587,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 306.0,
+          "realized_gain_total_dBi": 2.544744584408867,
+          "realized_gain_co_pol_dBi": 2.5447287055785135,
+          "realized_gain_cross_pol_dBi": -51.824921379830904,
+          "gain_total_dBi": 3.1400256569490055,
+          "gain_co_pol_dBi": 3.140009778118651,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 308.0,
+          "realized_gain_total_dBi": 2.736886943643018,
+          "realized_gain_co_pol_dBi": 2.7368765209344166,
+          "realized_gain_cross_pol_dBi": -53.461155421363785,
+          "gain_total_dBi": 3.3321680161831555,
+          "gain_co_pol_dBi": 3.3321575934745544,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 310.0,
+          "realized_gain_total_dBi": 2.9202389550639185,
+          "realized_gain_co_pol_dBi": 2.920233240432702,
+          "realized_gain_cross_pol_dBi": -55.88772492266167,
+          "gain_total_dBi": 3.5155200276040555,
+          "gain_co_pol_dBi": 3.5155143129728392,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 312.0,
+          "realized_gain_total_dBi": 3.095767469618394,
+          "realized_gain_co_pol_dBi": 3.095765049270907,
+          "realized_gain_cross_pol_dBi": -59.44329963857573,
+          "gain_total_dBi": 3.691048542158531,
+          "gain_co_pol_dBi": 3.6910461218110453,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 314.0,
+          "realized_gain_total_dBi": 3.264175912694807,
+          "realized_gain_co_pol_dBi": 3.2641750080772636,
+          "realized_gain_cross_pol_dBi": -63.54901759671539,
+          "gain_total_dBi": 3.859456985234944,
+          "gain_co_pol_dBi": 3.859456080617401,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 316.0,
+          "realized_gain_total_dBi": 3.4259197078067216,
+          "realized_gain_co_pol_dBi": 3.425918487689554,
+          "realized_gain_cross_pol_dBi": -62.08790863393627,
+          "gain_total_dBi": 4.021200780346859,
+          "gain_co_pol_dBi": 4.021199560229692,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 318.0,
+          "realized_gain_total_dBi": 3.581273547668775,
+          "realized_gain_co_pol_dBi": 3.5812703656850733,
+          "realized_gain_cross_pol_dBi": -57.769591647585294,
+          "gain_total_dBi": 4.176554620208912,
+          "gain_co_pol_dBi": 4.176551438225211,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 320.0,
+          "realized_gain_total_dBi": 3.730431268203298,
+          "realized_gain_co_pol_dBi": 3.730424799778829,
+          "realized_gain_cross_pol_dBi": -54.53942996652559,
+          "gain_total_dBi": 4.325712340743435,
+          "gain_co_pol_dBi": 4.3257058723189665,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 322.0,
+          "realized_gain_total_dBi": 3.8736141943743667,
+          "realized_gain_co_pol_dBi": 3.8736035119767016,
+          "realized_gain_cross_pol_dBi": -52.21754684900091,
+          "gain_total_dBi": 4.468895266914505,
+          "gain_co_pol_dBi": 4.468884584516839,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 324.0,
+          "realized_gain_total_dBi": 4.011164683371681,
+          "realized_gain_co_pol_dBi": 4.0111493366975015,
+          "realized_gain_cross_pol_dBi": -50.50654337453318,
+          "gain_total_dBi": 4.606445755911818,
+          "gain_co_pol_dBi": 4.606430409237639,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 326.0,
+          "realized_gain_total_dBi": 4.143606953389637,
+          "realized_gain_co_pol_dBi": 4.143587090390365,
+          "realized_gain_cross_pol_dBi": -49.25379782419384,
+          "gain_total_dBi": 4.738888025929774,
+          "gain_co_pol_dBi": 4.738868162930502,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 328.0,
+          "realized_gain_total_dBi": 4.271664902814658,
+          "realized_gain_co_pol_dBi": 4.271641395014731,
+          "realized_gain_cross_pol_dBi": -48.3940701060463,
+          "gain_total_dBi": 4.8669459753547955,
+          "gain_co_pol_dBi": 4.8669224675548675,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 330.0,
+          "realized_gain_total_dBi": 4.396234322075384,
+          "realized_gain_co_pol_dBi": 4.396208791447539,
+          "realized_gain_cross_pol_dBi": -47.911006606139736,
+          "gain_total_dBi": 4.991515394615521,
+          "gain_co_pol_dBi": 4.991489863987677,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 332.0,
+          "realized_gain_total_dBi": 4.518313362857282,
+          "realized_gain_co_pol_dBi": 4.518287999550827,
+          "realized_gain_cross_pol_dBi": -47.817483740313634,
+          "gain_total_dBi": 5.113594435397419,
+          "gain_co_pol_dBi": 5.113569072090964,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 334.0,
+          "realized_gain_total_dBi": 4.6389000851048525,
+          "realized_gain_co_pol_dBi": 4.6388772180285525,
+          "realized_gain_cross_pol_dBi": -48.146848052783824,
+          "gain_total_dBi": 5.23418115764499,
+          "gain_co_pol_dBi": 5.23415829056869,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 336.0,
+          "realized_gain_total_dBi": 4.7588697641218305,
+          "realized_gain_co_pol_dBi": 4.758851273087748,
+          "realized_gain_cross_pol_dBi": -48.94937060333723,
+          "gain_total_dBi": 5.354150836661969,
+          "gain_co_pol_dBi": 5.354132345627884,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 338.0,
+          "realized_gain_total_dBi": 4.878847855081989,
+          "realized_gain_co_pol_dBi": 4.878834626783464,
+          "realized_gain_cross_pol_dBi": -50.283962000831764,
+          "gain_total_dBi": 5.474128927622126,
+          "gain_co_pol_dBi": 5.474115699323602,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 340.0,
+          "realized_gain_total_dBi": 4.999096969544345,
+          "realized_gain_co_pol_dBi": 4.999088628304148,
+          "realized_gain_cross_pol_dBi": -52.16644403919226,
+          "gain_total_dBi": 5.594378042084482,
+          "gain_co_pol_dBi": 5.594369700844285,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 342.0,
+          "realized_gain_total_dBi": 5.1194370499762325,
+          "realized_gain_co_pol_dBi": 5.1194321056569345,
+          "realized_gain_cross_pol_dBi": -54.317343444442024,
+          "gain_total_dBi": 5.714718122516369,
+          "gain_co_pol_dBi": 5.714713178197072,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 344.0,
+          "realized_gain_total_dBi": 5.239215874531248,
+          "realized_gain_co_pol_dBi": 5.239212256326277,
+          "realized_gain_cross_pol_dBi": -55.553697387066705,
+          "gain_total_dBi": 5.834496947071386,
+          "gain_co_pol_dBi": 5.834493328866415,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 346.0,
+          "realized_gain_total_dBi": 5.3573412338346,
+          "realized_gain_co_pol_dBi": 5.3573370036254815,
+          "realized_gain_cross_pol_dBi": -54.756885623676894,
+          "gain_total_dBi": 5.952622306374736,
+          "gain_co_pol_dBi": 5.952618076165619,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 348.0,
+          "realized_gain_total_dBi": 5.472376930447103,
+          "realized_gain_co_pol_dBi": 5.472370883213355,
+          "realized_gain_cross_pol_dBi": -53.08990164562867,
+          "gain_total_dBi": 6.06765800298724,
+          "gain_co_pol_dBi": 6.067651955753491,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 350.0,
+          "realized_gain_total_dBi": 5.58269390909897,
+          "realized_gain_co_pol_dBi": 5.582685816609487,
+          "realized_gain_cross_pol_dBi": -51.714331813569785,
+          "gain_total_dBi": 6.177974981639107,
+          "gain_co_pol_dBi": 6.1779668891496256,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 352.0,
+          "realized_gain_total_dBi": 5.686657927451727,
+          "realized_gain_co_pol_dBi": 5.686648342676391,
+          "realized_gain_cross_pol_dBi": -50.875370601746454,
+          "gain_total_dBi": 6.281938999991864,
+          "gain_co_pol_dBi": 6.281929415216529,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 354.0,
+          "realized_gain_total_dBi": 5.7828285960426475,
+          "realized_gain_co_pol_dBi": 5.7828183328774365,
+          "realized_gain_cross_pol_dBi": -50.482206448559246,
+          "gain_total_dBi": 6.378109668582786,
+          "gain_co_pol_dBi": 6.378099405417574,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 356.0,
+          "realized_gain_total_dBi": 5.870142568959247,
+          "realized_gain_co_pol_dBi": 5.87013211528027,
+          "realized_gain_cross_pol_dBi": -50.315014179241395,
+          "gain_total_dBi": 6.465423641499385,
+          "gain_co_pol_dBi": 6.465413187820408,
+          "source_phi_deg": 180
+        },
+        {
+          "planar_angle_deg": 358.0,
+          "realized_gain_total_dBi": 5.9480559446339925,
+          "realized_gain_co_pol_dBi": 5.948045094940127,
+          "realized_gain_cross_pol_dBi": -50.0756177504029,
+          "gain_total_dBi": 6.543337017174129,
+          "gain_co_pol_dBi": 6.543326167480266,
+          "source_phi_deg": 180
+        }
+      ],
+      "closure_at_360": {
+        "planar_angle_deg": 360.0,
+        "realized_gain_total_dBi": 6.016626357269636,
+        "realized_gain_co_pol_dBi": 6.016614253373115,
+        "realized_gain_cross_pol_dBi": -49.53197078618543,
+        "gain_total_dBi": 6.611907429809774,
+        "gain_co_pol_dBi": 6.611895325913252,
+        "source_phi_deg": 0
+      }
+    },
+    "H_plane_yz": {
+      "title": "H-plane y-z at 9.4 GHz",
+      "halves": [
+        {
+          "phi_deg": 90,
+          "half": "+y",
+          "theta_points": 91,
+          "theta_range_deg": [
+            0.0,
+            180.0
+          ]
+        },
+        {
+          "phi_deg": 270,
+          "half": "-y",
+          "theta_points": 91,
+          "theta_range_deg": [
+            0.0,
+            180.0
+          ]
+        }
+      ],
+      "curve": [
+        {
+          "planar_angle_deg": 0.0,
+          "realized_gain_total_dBi": 6.016626357269636,
+          "realized_gain_co_pol_dBi": 6.016614253373115,
+          "realized_gain_cross_pol_dBi": -49.53197078618638,
+          "gain_total_dBi": 6.611907429809774,
+          "gain_co_pol_dBi": 6.611895325913252,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 2.0,
+          "realized_gain_total_dBi": 6.0185337477303404,
+          "realized_gain_co_pol_dBi": 6.015213269606685,
+          "realized_gain_cross_pol_dBi": -25.14896326538777,
+          "gain_total_dBi": 6.613814820270477,
+          "gain_co_pol_dBi": 6.610494342146822,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 4.0,
+          "realized_gain_total_dBi": 6.011886812017263,
+          "realized_gain_co_pol_dBi": 5.998640100041232,
+          "realized_gain_cross_pol_dBi": -19.151497038170405,
+          "gain_total_dBi": 6.6071678845574,
+          "gain_co_pol_dBi": 6.5939211725813704,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 6.0,
+          "realized_gain_total_dBi": 5.995629386254011,
+          "realized_gain_co_pol_dBi": 5.966111254349368,
+          "realized_gain_cross_pol_dBi": -15.696075742167672,
+          "gain_total_dBi": 6.5909104587941485,
+          "gain_co_pol_dBi": 6.561392326889505,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 8.0,
+          "realized_gain_total_dBi": 5.968462073239785,
+          "realized_gain_co_pol_dBi": 5.91675961342775,
+          "realized_gain_cross_pol_dBi": -13.300094566150376,
+          "gain_total_dBi": 6.563743145779921,
+          "gain_co_pol_dBi": 6.512040685967887,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 10.0,
+          "realized_gain_total_dBi": 5.928941776028119,
+          "realized_gain_co_pol_dBi": 5.8497167187159524,
+          "realized_gain_cross_pol_dBi": -11.499828026998104,
+          "gain_total_dBi": 6.5242228485682565,
+          "gain_co_pol_dBi": 6.44499779125609,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 12.0,
+          "realized_gain_total_dBi": 5.875594555366339,
+          "realized_gain_co_pol_dBi": 5.764205142268026,
+          "realized_gain_cross_pol_dBi": -10.089385068117911,
+          "gain_total_dBi": 6.4708756279064765,
+          "gain_co_pol_dBi": 6.359486214808165,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 14.0,
+          "realized_gain_total_dBi": 5.807035102479325,
+          "realized_gain_co_pol_dBi": 5.6596356391397205,
+          "realized_gain_cross_pol_dBi": -8.959340273690287,
+          "gain_total_dBi": 6.402316175019463,
+          "gain_co_pol_dBi": 6.254916711679858,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 16.0,
+          "realized_gain_total_dBi": 5.722084333206409,
+          "realized_gain_co_pol_dBi": 5.5357015542693135,
+          "realized_gain_cross_pol_dBi": -8.044559062132366,
+          "gain_total_dBi": 6.317365405746546,
+          "gain_co_pol_dBi": 6.13098262680945,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 18.0,
+          "realized_gain_total_dBi": 5.619874487756567,
+          "realized_gain_co_pol_dBi": 5.392460112949726,
+          "realized_gain_cross_pol_dBi": -7.30300051415631,
+          "gain_total_dBi": 6.2151555602967035,
+          "gain_co_pol_dBi": 5.987741185489863,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 20.0,
+          "realized_gain_total_dBi": 5.499929052162978,
+          "realized_gain_co_pol_dBi": 5.230387294720203,
+          "realized_gain_cross_pol_dBi": -6.705727366867805,
+          "gain_total_dBi": 6.095210124703114,
+          "gain_co_pol_dBi": 5.825668367260341,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 22.0,
+          "realized_gain_total_dBi": 5.3622034921038235,
+          "realized_gain_co_pol_dBi": 5.0503909175204855,
+          "realized_gain_cross_pol_dBi": -6.231676889839784,
+          "gain_total_dBi": 5.957484564643961,
+          "gain_co_pol_dBi": 5.645671990060622,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 24.0,
+          "realized_gain_total_dBi": 5.207073206427406,
+          "realized_gain_co_pol_dBi": 4.8537667036351735,
+          "realized_gain_cross_pol_dBi": -5.864709325991625,
+          "gain_total_dBi": 5.8023542789675435,
+          "gain_co_pol_dBi": 5.449047776175312,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 26.0,
+          "realized_gain_total_dBi": 5.035258465235057,
+          "realized_gain_co_pol_dBi": 4.642086057286975,
+          "realized_gain_cross_pol_dBi": -5.591857529635879,
+          "gain_total_dBi": 5.630539537775194,
+          "gain_co_pol_dBi": 5.237367129827112,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 28.0,
+          "realized_gain_total_dBi": 4.847683444484317,
+          "realized_gain_co_pol_dBi": 4.417013362862142,
+          "realized_gain_cross_pol_dBi": -5.402268345619591,
+          "gain_total_dBi": 5.442964517024454,
+          "gain_co_pol_dBi": 5.012294435402279,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 29.999999999999996,
+          "realized_gain_total_dBi": 4.645278058379397,
+          "realized_gain_co_pol_dBi": 4.180064922558207,
+          "realized_gain_cross_pol_dBi": -5.286575743371667,
+          "gain_total_dBi": 5.240559130919534,
+          "gain_co_pol_dBi": 4.775345995098345,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 32.0,
+          "realized_gain_total_dBi": 4.428745787338183,
+          "realized_gain_co_pol_dBi": 3.932339082451819,
+          "realized_gain_cross_pol_dBi": -5.23656037176098,
+          "gain_total_dBi": 5.024026859878321,
+          "gain_co_pol_dBi": 4.527620154991957,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 34.0,
+          "realized_gain_total_dBi": 4.198334713034097,
+          "realized_gain_co_pol_dBi": 3.674262885183814,
+          "realized_gain_cross_pol_dBi": -5.245001457713267,
+          "gain_total_dBi": 4.793615785574233,
+          "gain_co_pol_dBi": 4.269543957723952,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 36.0,
+          "realized_gain_total_dBi": 3.9536575686387603,
+          "realized_gain_co_pol_dBi": 3.4054083527483714,
+          "realized_gain_cross_pol_dBi": -5.305646573885108,
+          "gain_total_dBi": 4.548938641178898,
+          "gain_co_pol_dBi": 4.000689425288508,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 38.0,
+          "realized_gain_total_dBi": 3.693605139704096,
+          "realized_gain_co_pol_dBi": 3.124425974326509,
+          "realized_gain_cross_pol_dBi": -5.413229902502826,
+          "gain_total_dBi": 4.288886212244233,
+          "gain_co_pol_dBi": 3.7197070468666467,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 40.0,
+          "realized_gain_total_dBi": 3.4163839855897224,
+          "realized_gain_co_pol_dBi": 2.8291232757926594,
+          "realized_gain_cross_pol_dBi": -5.56347176123844,
+          "gain_total_dBi": 4.011665058129861,
+          "gain_co_pol_dBi": 3.4244043483327964,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 42.0,
+          "realized_gain_total_dBi": 3.1196869018747146,
+          "realized_gain_co_pol_dBi": 2.5166875460539373,
+          "realized_gain_cross_pol_dBi": -5.752999472119046,
+          "gain_total_dBi": 3.7149679744148516,
+          "gain_co_pol_dBi": 3.1119686185940747,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 44.0,
+          "realized_gain_total_dBi": 2.800979397442312,
+          "realized_gain_co_pol_dBi": 2.184023047662296,
+          "realized_gain_cross_pol_dBi": -5.979146267170853,
+          "gain_total_dBi": 3.3962604699824492,
+          "gain_co_pol_dBi": 2.779304120202433,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 46.0,
+          "realized_gain_total_dBi": 2.457865135334229,
+          "realized_gain_co_pol_dBi": 1.8281530859295714,
+          "realized_gain_cross_pol_dBi": -6.239610213572999,
+          "gain_total_dBi": 3.053146207874367,
+          "gain_co_pol_dBi": 2.4234341584697083,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 48.0,
+          "realized_gain_total_dBi": 2.0884824237543915,
+          "realized_gain_co_pol_dBi": 1.44663025751308,
+          "realized_gain_cross_pol_dBi": -6.531984855188547,
+          "gain_total_dBi": 2.683763496294529,
+          "gain_co_pol_dBi": 2.0419113300532175,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 50.0,
+          "realized_gain_total_dBi": 1.6918824517636013,
+          "realized_gain_co_pol_dBi": 1.0379023233540776,
+          "realized_gain_cross_pol_dBi": -6.853202675702934,
+          "gain_total_dBi": 2.2871635243037387,
+          "gain_co_pol_dBi": 1.6331833958942152,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 52.0,
+          "realized_gain_total_dBi": 1.2683443305322861,
+          "realized_gain_co_pol_dBi": 0.6015910859037381,
+          "realized_gain_cross_pol_dBi": -7.198959710377572,
+          "gain_total_dBi": 1.8636254030724237,
+          "gain_co_pol_dBi": 1.196872158443876,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 54.0,
+          "realized_gain_total_dBi": 0.8195874911599459,
+          "realized_gain_co_pol_dBi": 0.13865205813785653,
+          "realized_gain_cross_pol_dBi": -7.563216385197453,
+          "gain_total_dBi": 1.4148685637000828,
+          "gain_co_pol_dBi": 0.7339331306779944,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 56.0,
+          "realized_gain_total_dBi": 0.34884602573368795,
+          "realized_gain_co_pol_dBi": -0.34860882055678305,
+          "realized_gain_cross_pol_dBi": -7.937897562223361,
+          "gain_total_dBi": 0.9441270982738257,
+          "gain_co_pol_dBi": 0.24667225198335457,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 58.00000000000001,
+          "realized_gain_total_dBi": -0.13922654742172946,
+          "realized_gain_co_pol_dBi": -0.8566771611972673,
+          "realized_gain_cross_pol_dBi": -8.31293755020887,
+          "gain_total_dBi": 0.45605452511840805,
+          "gain_co_pol_dBi": -0.26139608865712965,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 59.99999999999999,
+          "realized_gain_total_dBi": -0.6388446060134033,
+          "realized_gain_co_pol_dBi": -1.3811346587288083,
+          "realized_gain_cross_pol_dBi": -8.676811325678496,
+          "gain_total_dBi": -0.043563533473266254,
+          "gain_co_pol_dBi": -0.7858535861886712,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 62.0,
+          "realized_gain_total_dBi": -1.143571193914815,
+          "realized_gain_co_pol_dBi": -1.9171098083921176,
+          "realized_gain_cross_pol_dBi": -9.01762440123984,
+          "gain_total_dBi": -0.5482901213746777,
+          "gain_co_pol_dBi": -1.3218287358519807,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 64.0,
+          "realized_gain_total_dBi": -1.646956142134671,
+          "realized_gain_co_pol_dBi": -2.4598289471003314,
+          "realized_gain_cross_pol_dBi": -9.324672142988153,
+          "gain_total_dBi": -1.0516750695945336,
+          "gain_co_pol_dBi": -1.8645478745601938,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 66.0,
+          "realized_gain_total_dBi": -2.1432464299878458,
+          "realized_gain_co_pol_dBi": -3.0051891049031676,
+          "realized_gain_cross_pol_dBi": -9.590151492736718,
+          "gain_total_dBi": -1.5479653574477088,
+          "gain_co_pol_dBi": -2.4099080323630298,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 68.0,
+          "realized_gain_total_dBi": -2.628040237574142,
+          "realized_gain_co_pol_dBi": -3.550251513403083,
+          "realized_gain_cross_pol_dBi": -9.810528239216893,
+          "gain_total_dBi": -2.0327591650340042,
+          "gain_co_pol_dBi": -2.954970440862945,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 70.0,
+          "realized_gain_total_dBi": -3.0987429509925786,
+          "realized_gain_co_pol_dBi": -4.093556844184284,
+          "realized_gain_cross_pol_dBi": -9.987083889993826,
+          "gain_total_dBi": -2.503461878452441,
+          "gain_co_pol_dBi": -3.4982757716441464,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 72.0,
+          "realized_gain_total_dBi": -3.5547179348945845,
+          "realized_gain_co_pol_dBi": -4.635197088615347,
+          "realized_gain_cross_pol_dBi": -10.125441978767595,
+          "gain_total_dBi": -2.959436862354447,
+          "gain_co_pol_dBi": -4.03991601607521,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 74.0,
+          "realized_gain_total_dBi": -3.99710165474323,
+          "realized_gain_co_pol_dBi": -5.176635719202359,
+          "realized_gain_cross_pol_dBi": -10.234266835722718,
+          "gain_total_dBi": -3.4018205822030936,
+          "gain_co_pol_dBi": -4.581354646662222,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 76.0,
+          "realized_gain_total_dBi": -4.428341204899631,
+          "realized_gain_co_pol_dBi": -5.720325593878002,
+          "realized_gain_cross_pol_dBi": -10.323600939224388,
+          "gain_total_dBi": -3.8330601323594937,
+          "gain_co_pol_dBi": -5.125044521337864,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 78.0,
+          "realized_gain_total_dBi": -4.851574562025672,
+          "realized_gain_co_pol_dBi": -6.269210338090838,
+          "realized_gain_cross_pol_dBi": -10.403324819873514,
+          "gain_total_dBi": -4.256293489485534,
+          "gain_co_pol_dBi": -5.6739292655507,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 80.0,
+          "realized_gain_total_dBi": -5.269988533677149,
+          "realized_gain_co_pol_dBi": -6.826199226613083,
+          "realized_gain_cross_pol_dBi": -10.482042930309701,
+          "gain_total_dBi": -4.674707461137011,
+          "gain_co_pol_dBi": -6.2309181540729455,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 82.0,
+          "realized_gain_total_dBi": -5.6862619474709035,
+          "realized_gain_co_pol_dBi": -7.393683721173465,
+          "realized_gain_cross_pol_dBi": -10.566474142664735,
+          "gain_total_dBi": -5.090980874930766,
+          "gain_co_pol_dBi": -6.798402648633328,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 84.0,
+          "realized_gain_total_dBi": -6.102155546479489,
+          "realized_gain_co_pol_dBi": -7.97313170102349,
+          "realized_gain_cross_pol_dBi": -10.661271342810291,
+          "gain_total_dBi": -5.506874473939352,
+          "gain_co_pol_dBi": -7.377850628483352,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 86.0,
+          "realized_gain_total_dBi": -6.5182693394338855,
+          "realized_gain_co_pol_dBi": -8.564769282271707,
+          "realized_gain_cross_pol_dBi": -10.769137483615307,
+          "gain_total_dBi": -5.922988266893747,
+          "gain_co_pol_dBi": -7.96948820973157,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 88.0,
+          "realized_gain_total_dBi": -6.9339657538965636,
+          "realized_gain_co_pol_dBi": -9.16735019121457,
+          "realized_gain_cross_pol_dBi": -10.89111580296258,
+          "gain_total_dBi": -6.338684681356427,
+          "gain_co_pol_dBi": -8.572069118674433,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 90.0,
+          "realized_gain_total_dBi": -7.347452974107189,
+          "realized_gain_co_pol_dBi": -9.778021850835797,
+          "realized_gain_cross_pol_dBi": -11.026969653276977,
+          "gain_total_dBi": -6.752171901567053,
+          "gain_co_pol_dBi": -9.18274077829566,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 92.0,
+          "realized_gain_total_dBi": -7.75602864713535,
+          "realized_gain_co_pol_dBi": -10.392322131818577,
+          "realized_gain_cross_pol_dBi": -11.175605060025278,
+          "gain_total_dBi": -7.160747574595212,
+          "gain_co_pol_dBi": -9.797041059278438,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 94.0,
+          "realized_gain_total_dBi": -8.156487237874098,
+          "realized_gain_co_pol_dBi": -11.004370949023619,
+          "realized_gain_cross_pol_dBi": -11.335514210164103,
+          "gain_total_dBi": -7.56120616533396,
+          "gain_co_pol_dBi": -10.40908987648348,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 96.0,
+          "realized_gain_total_dBi": -8.545682852135613,
+          "realized_gain_co_pol_dBi": -11.60733794015654,
+          "realized_gain_cross_pol_dBi": -11.505227859349699,
+          "gain_total_dBi": -7.950401779595476,
+          "gain_co_pol_dBi": -11.012056867616405,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 98.0,
+          "realized_gain_total_dBi": -8.921207075656543,
+          "realized_gain_co_pol_dBi": -12.19424469595798,
+          "realized_gain_cross_pol_dBi": -11.68376167483819,
+          "gain_total_dBi": -8.325926003116406,
+          "gain_co_pol_dBi": -11.598963623417845,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 100.0,
+          "realized_gain_total_dBi": -9.28209339364973,
+          "realized_gain_co_pol_dBi": -12.759072972525047,
+          "realized_gain_cross_pol_dBi": -11.87103135629531,
+          "gain_total_dBi": -8.686812321109592,
+          "gain_co_pol_dBi": -12.163791899984911,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 102.0,
+          "realized_gain_total_dBi": -9.629415470391871,
+          "realized_gain_co_pol_dBi": -13.29800130387209,
+          "realized_gain_cross_pol_dBi": -12.068201406555465,
+          "gain_total_dBi": -9.034134397851734,
+          "gain_co_pol_dBi": -12.702720231331952,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 104.0,
+          "realized_gain_total_dBi": -9.966633712363183,
+          "realized_gain_co_pol_dBi": -13.810436389134066,
+          "realized_gain_cross_pol_dBi": -12.277930152080106,
+          "gain_total_dBi": -9.371352639823048,
+          "gain_co_pol_dBi": -13.215155316593927,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 106.0,
+          "realized_gain_total_dBi": -10.299582520925892,
+          "realized_gain_co_pol_dBi": -14.299441939913223,
+          "realized_gain_cross_pol_dBi": -12.504483812689768,
+          "gain_total_dBi": -9.704301448385754,
+          "gain_co_pol_dBi": -13.704160867373083,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 108.0,
+          "realized_gain_total_dBi": -10.636073191050418,
+          "realized_gain_co_pol_dBi": -14.771273927252144,
+          "realized_gain_cross_pol_dBi": -12.753714566332228,
+          "gain_total_dBi": -10.04079211851028,
+          "gain_co_pol_dBi": -14.175992854712007,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 110.0,
+          "realized_gain_total_dBi": -10.985181239705927,
+          "realized_gain_co_pol_dBi": -15.233982974290877,
+          "realized_gain_cross_pol_dBi": -13.032925539932442,
+          "gain_total_dBi": -10.389900167165791,
+          "gain_co_pol_dBi": -14.63870190175074,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 112.0,
+          "realized_gain_total_dBi": -11.356352048810539,
+          "realized_gain_co_pol_dBi": -15.695317050920565,
+          "realized_gain_cross_pol_dBi": -13.350670735817292,
+          "gain_total_dBi": -10.7610709762704,
+          "gain_co_pol_dBi": -15.10003597838043,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 114.0,
+          "realized_gain_total_dBi": -11.758474778687184,
+          "realized_gain_co_pol_dBi": -16.16033362184745,
+          "realized_gain_cross_pol_dBi": -13.71655337085942,
+          "gain_total_dBi": -11.163193706147048,
+          "gain_co_pol_dBi": -15.565052549307312,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 116.00000000000001,
+          "realized_gain_total_dBi": -12.199051390099129,
+          "realized_gain_co_pol_dBi": -16.629209561808192,
+          "realized_gain_cross_pol_dBi": -14.14109081919314,
+          "gain_total_dBi": -11.603770317558993,
+          "gain_co_pol_dBi": -16.033928489268057,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 118.00000000000001,
+          "realized_gain_total_dBi": -12.683554011377304,
+          "realized_gain_co_pol_dBi": -17.09582328529311,
+          "realized_gain_cross_pol_dBi": -14.635713250331051,
+          "gain_total_dBi": -12.088272938837166,
+          "gain_co_pol_dBi": -16.500542212752976,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 119.99999999999999,
+          "realized_gain_total_dBi": -13.215047107988934,
+          "realized_gain_co_pol_dBi": -17.5478428708683,
+          "realized_gain_cross_pol_dBi": -15.212965404970976,
+          "gain_total_dBi": -12.619766035448796,
+          "gain_co_pol_dBi": -16.952561798328162,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 121.99999999999999,
+          "realized_gain_total_dBi": -13.794161657537385,
+          "realized_gain_co_pol_dBi": -17.969128135360506,
+          "realized_gain_cross_pol_dBi": -15.886998812569718,
+          "gain_total_dBi": -13.198880584997246,
+          "gain_co_pol_dBi": -17.37384706282037,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 124.0,
+          "realized_gain_total_dBi": -14.41953401742291,
+          "realized_gain_co_pol_dBi": -18.344796922394444,
+          "realized_gain_cross_pol_dBi": -16.674491557118177,
+          "gain_total_dBi": -13.824252944882772,
+          "gain_co_pol_dBi": -17.74951584985431,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 126.0,
+          "realized_gain_total_dBi": -15.088824892707951,
+          "realized_gain_co_pol_dBi": -18.667956435480942,
+          "realized_gain_cross_pol_dBi": -17.596243148173038,
+          "gain_total_dBi": -14.493543820167814,
+          "gain_co_pol_dBi": -18.072675362940803,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 128.0,
+          "realized_gain_total_dBi": -15.80035917037324,
+          "realized_gain_co_pol_dBi": -18.945450313455478,
+          "realized_gain_cross_pol_dBi": -18.67992580283329,
+          "gain_total_dBi": -15.2050780978331,
+          "gain_co_pol_dBi": -18.350169240915342,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 130.0,
+          "realized_gain_total_dBi": -16.555230806458844,
+          "realized_gain_co_pol_dBi": -19.199741388326302,
+          "realized_gain_cross_pol_dBi": -19.964986466175304,
+          "gain_total_dBi": -15.959949733918705,
+          "gain_co_pol_dBi": -18.604460315786163,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 132.0,
+          "realized_gain_total_dBi": -17.359406470963002,
+          "realized_gain_co_pol_dBi": -19.466205361443595,
+          "realized_gain_cross_pol_dBi": -21.511917013062877,
+          "gain_total_dBi": -16.764125398422866,
+          "gain_co_pol_dBi": -18.87092428890346,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 134.0,
+          "realized_gain_total_dBi": -18.225000414914586,
+          "realized_gain_co_pol_dBi": -19.7879823408567,
+          "realized_gain_cross_pol_dBi": -23.42138261873508,
+          "gain_total_dBi": -17.62971934237445,
+          "gain_co_pol_dBi": -19.192701268316565,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 136.0,
+          "realized_gain_total_dBi": -19.169460134613658,
+          "realized_gain_co_pol_dBi": -20.211558427344514,
+          "realized_gain_cross_pol_dBi": -25.878851645857623,
+          "gain_total_dBi": -18.574179062073522,
+          "gain_co_pol_dBi": -19.616277354804378,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 138.0,
+          "realized_gain_total_dBi": -20.210458877807294,
+          "realized_gain_co_pol_dBi": -20.785128955660284,
+          "realized_gain_cross_pol_dBi": -29.278283233087606,
+          "gain_total_dBi": -19.615177805267155,
+          "gain_co_pol_dBi": -20.189847883120144,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 140.0,
+          "realized_gain_total_dBi": -21.35157579729438,
+          "realized_gain_co_pol_dBi": -21.560216167972676,
+          "realized_gain_cross_pol_dBi": -34.63933800822,
+          "gain_total_dBi": -20.75629472475424,
+          "gain_co_pol_dBi": -20.96493509543254,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 142.0,
+          "realized_gain_total_dBi": -22.54781496637743,
+          "realized_gain_co_pol_dBi": -22.59615216231338,
+          "realized_gain_cross_pol_dBi": -42.10698972919715,
+          "gain_total_dBi": -21.95253389383729,
+          "gain_co_pol_dBi": -22.00087108977324,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 144.0,
+          "realized_gain_total_dBi": -23.637581644001173,
+          "realized_gain_co_pol_dBi": -23.966206452387198,
+          "realized_gain_cross_pol_dBi": -35.01169764349754,
+          "gain_total_dBi": -23.042300571461034,
+          "gain_co_pol_dBi": -23.370925379847062,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 146.0,
+          "realized_gain_total_dBi": -24.28225350599844,
+          "realized_gain_co_pol_dBi": -25.758506795753124,
+          "realized_gain_cross_pol_dBi": -29.685725915138907,
+          "gain_total_dBi": -23.6869724334583,
+          "gain_co_pol_dBi": -25.16322572321299,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 148.0,
+          "realized_gain_total_dBi": -24.123671297513184,
+          "realized_gain_co_pol_dBi": -28.027859821591107,
+          "realized_gain_cross_pol_dBi": -26.393033346237004,
+          "gain_total_dBi": -23.528390224973048,
+          "gain_co_pol_dBi": -27.43257874905097,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 150.0,
+          "realized_gain_total_dBi": -23.18408316548075,
+          "realized_gain_co_pol_dBi": -30.456277260864294,
+          "realized_gain_cross_pol_dBi": -24.085340362944066,
+          "gain_total_dBi": -22.58880209294061,
+          "gain_co_pol_dBi": -29.860996188324158,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 152.0,
+          "realized_gain_total_dBi": -21.850772745218798,
+          "realized_gain_co_pol_dBi": -31.359694933062194,
+          "realized_gain_cross_pol_dBi": -22.3665040640279,
+          "gain_total_dBi": -21.255491672678662,
+          "gain_co_pol_dBi": -30.76441386052206,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 154.0,
+          "realized_gain_total_dBi": -20.47528764813732,
+          "realized_gain_co_pol_dBi": -29.48931829526565,
+          "realized_gain_cross_pol_dBi": -21.057622364766956,
+          "gain_total_dBi": -19.880006575597182,
+          "gain_co_pol_dBi": -28.894037222725512,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 156.0,
+          "realized_gain_total_dBi": -19.231115640282876,
+          "realized_gain_co_pol_dBi": -26.790561096248688,
+          "realized_gain_cross_pol_dBi": -20.068737355643236,
+          "gain_total_dBi": -18.635834567742737,
+          "gain_co_pol_dBi": -26.19528002370855,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 158.0,
+          "realized_gain_total_dBi": -18.17650595726033,
+          "realized_gain_co_pol_dBi": -24.422970680000343,
+          "realized_gain_cross_pol_dBi": -19.353142086730724,
+          "gain_total_dBi": -17.58122488472019,
+          "gain_co_pol_dBi": -23.827689607460204,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 160.0,
+          "realized_gain_total_dBi": -17.31920900485385,
+          "realized_gain_co_pol_dBi": -22.50142968949083,
+          "realized_gain_cross_pol_dBi": -18.88833966168661,
+          "gain_total_dBi": -16.72392793231371,
+          "gain_co_pol_dBi": -21.90614861695069,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 162.0,
+          "realized_gain_total_dBi": -16.647725951382558,
+          "realized_gain_co_pol_dBi": -20.943273422754306,
+          "realized_gain_cross_pol_dBi": -18.667550962032355,
+          "gain_total_dBi": -16.05244487884242,
+          "gain_co_pol_dBi": -20.34799235021417,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 164.0,
+          "realized_gain_total_dBi": -16.143393912046974,
+          "realized_gain_co_pol_dBi": -19.664930923882192,
+          "realized_gain_cross_pol_dBi": -18.696349512270686,
+          "gain_total_dBi": -15.548112839506835,
+          "gain_co_pol_dBi": -19.069649851342053,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 166.0,
+          "realized_gain_total_dBi": -15.78447267121087,
+          "realized_gain_co_pol_dBi": -18.60555198288108,
+          "realized_gain_cross_pol_dBi": -18.992614607144173,
+          "gain_total_dBi": -15.18919159867073,
+          "gain_co_pol_dBi": -18.010270910340942,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 168.0,
+          "realized_gain_total_dBi": -15.54731459959958,
+          "realized_gain_co_pol_dBi": -17.724268585380788,
+          "realized_gain_cross_pol_dBi": -19.589769340287095,
+          "gain_total_dBi": -14.952033527059443,
+          "gain_co_pol_dBi": -17.12898751284065,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 170.0,
+          "realized_gain_total_dBi": -15.406772928501816,
+          "realized_gain_co_pol_dBi": -16.995157447111314,
+          "realized_gain_cross_pol_dBi": -20.545073177156684,
+          "gain_total_dBi": -14.811491855961679,
+          "gain_co_pol_dBi": -16.399876374571175,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 172.0,
+          "realized_gain_total_dBi": -15.336853317444143,
+          "realized_gain_co_pol_dBi": -16.40304801536036,
+          "realized_gain_cross_pol_dBi": -21.958527765895216,
+          "gain_total_dBi": -14.741572244904006,
+          "gain_co_pol_dBi": -15.807766942820223,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 174.0,
+          "realized_gain_total_dBi": -15.312105826773363,
+          "realized_gain_co_pol_dBi": -15.94023443789654,
+          "realized_gain_cross_pol_dBi": -24.019742834949653,
+          "gain_total_dBi": -14.716824754233226,
+          "gain_co_pol_dBi": -15.344953365356403,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 176.0,
+          "realized_gain_total_dBi": -15.309841164685709,
+          "realized_gain_co_pol_dBi": -15.603899581123482,
+          "realized_gain_cross_pol_dBi": -27.149547770585585,
+          "gain_total_dBi": -14.714560092145572,
+          "gain_co_pol_dBi": -15.008618508583345,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 178.0,
+          "realized_gain_total_dBi": -15.312761615735306,
+          "realized_gain_co_pol_dBi": -15.394143044107448,
+          "realized_gain_cross_pol_dBi": -32.6259788206059,
+          "gain_total_dBi": -14.717480543195169,
+          "gain_co_pol_dBi": -14.798861971567312,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 180.0,
+          "realized_gain_total_dBi": -15.311168536433279,
+          "realized_gain_co_pol_dBi": -15.312545051112007,
+          "realized_gain_cross_pol_dBi": -50.30189141923281,
+          "gain_total_dBi": -14.71588746389314,
+          "gain_co_pol_dBi": -14.717263978571872,
+          "source_phi_deg": 90
+        },
+        {
+          "planar_angle_deg": 182.0,
+          "realized_gain_total_dBi": -15.303878034984994,
+          "realized_gain_co_pol_dBi": -15.36119395295204,
+          "realized_gain_cross_pol_dBi": -34.127595065041994,
+          "gain_total_dBi": -14.708596962444858,
+          "gain_co_pol_dBi": -14.765912880411902,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 184.0,
+          "realized_gain_total_dBi": -15.297500397997776,
+          "realized_gain_co_pol_dBi": -15.54210258609658,
+          "realized_gain_cross_pol_dBi": -27.912467225573852,
+          "gain_total_dBi": -14.702219325457639,
+          "gain_co_pol_dBi": -14.946821513556444,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 186.0,
+          "realized_gain_total_dBi": -15.304506378509844,
+          "realized_gain_co_pol_dBi": -15.856964403847265,
+          "realized_gain_cross_pol_dBi": -24.532657815757254,
+          "gain_total_dBi": -14.709225305969706,
+          "gain_co_pol_dBi": -15.261683331307127,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 188.0,
+          "realized_gain_total_dBi": -15.3409660961474,
+          "realized_gain_co_pol_dBi": -16.307259703293965,
+          "realized_gain_cross_pol_dBi": -22.341910402955826,
+          "gain_total_dBi": -14.745685023607262,
+          "gain_co_pol_dBi": -15.711978630753826,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 190.0,
+          "realized_gain_total_dBi": -15.42475230275868,
+          "realized_gain_co_pol_dBi": -16.894810036547263,
+          "realized_gain_cross_pol_dBi": -20.843566602433686,
+          "gain_total_dBi": -14.829471230218543,
+          "gain_co_pol_dBi": -16.299528964007127,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 192.0,
+          "realized_gain_total_dBi": -15.574564218964106,
+          "realized_gain_co_pol_dBi": -17.622983233729418,
+          "realized_gain_cross_pol_dBi": -19.822246164835292,
+          "gain_total_dBi": -14.97928314642397,
+          "gain_co_pol_dBi": -17.02770216118928,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 194.0,
+          "realized_gain_total_dBi": -15.809715631639614,
+          "realized_gain_co_pol_dBi": -18.498853726254353,
+          "realized_gain_cross_pol_dBi": -19.166837653753642,
+          "gain_total_dBi": -15.214434559099477,
+          "gain_co_pol_dBi": -17.903572653714214,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 196.0,
+          "realized_gain_total_dBi": -16.150430135358064,
+          "realized_gain_co_pol_dBi": -19.53670288349979,
+          "realized_gain_cross_pol_dBi": -18.814728225495706,
+          "gain_total_dBi": -15.555149062817929,
+          "gain_co_pol_dBi": -18.94142181095965,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 198.0,
+          "realized_gain_total_dBi": -16.618366374395706,
+          "realized_gain_co_pol_dBi": -20.763300617123072,
+          "realized_gain_cross_pol_dBi": -18.72990224605982,
+          "gain_total_dBi": -16.02308530185557,
+          "gain_co_pol_dBi": -20.168019544582933,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 200.0,
+          "realized_gain_total_dBi": -17.23711448974575,
+          "realized_gain_co_pol_dBi": -22.225443550483263,
+          "realized_gain_cross_pol_dBi": -18.89340802197599,
+          "gain_total_dBi": -16.64183341720561,
+          "gain_co_pol_dBi": -21.63016247794313,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 202.0,
+          "realized_gain_total_dBi": -18.0322588127554,
+          "realized_gain_co_pol_dBi": -23.999775307578105,
+          "realized_gain_cross_pol_dBi": -19.299485822662007,
+          "gain_total_dBi": -17.436977740215262,
+          "gain_co_pol_dBi": -23.404494235037966,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 204.0,
+          "realized_gain_total_dBi": -19.029899535678815,
+          "realized_gain_co_pol_dBi": -26.19945223129417,
+          "realized_gain_cross_pol_dBi": -19.955176649798226,
+          "gain_total_dBi": -18.43461846313868,
+          "gain_co_pol_dBi": -25.60417115875403,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 206.0,
+          "realized_gain_total_dBi": -20.250194315554904,
+          "realized_gain_co_pol_dBi": -28.926508148962856,
+          "realized_gain_cross_pol_dBi": -20.883217634203138,
+          "gain_total_dBi": -19.654913243014768,
+          "gain_co_pol_dBi": -28.33122707642272,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 208.0,
+          "realized_gain_total_dBi": -21.68553244060904,
+          "realized_gain_co_pol_dBi": -31.807707681946894,
+          "realized_gain_cross_pol_dBi": -22.129742073653475,
+          "gain_total_dBi": -21.090251368068902,
+          "gain_co_pol_dBi": -31.212426609406755,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 210.0,
+          "realized_gain_total_dBi": -23.236397366642315,
+          "realized_gain_co_pol_dBi": -32.51967438749621,
+          "realized_gain_cross_pol_dBi": -23.78143102852433,
+          "gain_total_dBi": -22.64111629410218,
+          "gain_co_pol_dBi": -31.924393314956077,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 212.0,
+          "realized_gain_total_dBi": -24.57376732457305,
+          "realized_gain_co_pol_dBi": -30.09004614252621,
+          "realized_gain_cross_pol_dBi": -26.005172990345976,
+          "gain_total_dBi": -23.978486252032912,
+          "gain_co_pol_dBi": -29.494765069986073,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 214.0,
+          "realized_gain_total_dBi": -25.093039411345003,
+          "realized_gain_co_pol_dBi": -27.26102355814115,
+          "realized_gain_cross_pol_dBi": -29.149313070502988,
+          "gain_total_dBi": -24.497758338804864,
+          "gain_co_pol_dBi": -26.66574248560101,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 216.0,
+          "realized_gain_total_dBi": -24.467966560246836,
+          "realized_gain_co_pol_dBi": -24.983088178584964,
+          "realized_gain_cross_pol_dBi": -33.981727217546144,
+          "gain_total_dBi": -23.872685487706697,
+          "gain_co_pol_dBi": -24.387807106044825,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 218.0,
+          "realized_gain_total_dBi": -23.129430095637908,
+          "realized_gain_co_pol_dBi": -23.23807102163576,
+          "realized_gain_cross_pol_dBi": -39.20154584795898,
+          "gain_total_dBi": -22.534149023097775,
+          "gain_co_pol_dBi": -22.64278994909563,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 220.0,
+          "realized_gain_total_dBi": -21.63793563716682,
+          "realized_gain_co_pol_dBi": -21.909039574806876,
+          "realized_gain_cross_pol_dBi": -33.81926734545691,
+          "gain_total_dBi": -21.04265456462668,
+          "gain_co_pol_dBi": -21.313758502266737,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 222.0,
+          "realized_gain_total_dBi": -20.256085731832044,
+          "realized_gain_co_pol_dBi": -20.9021161808656,
+          "realized_gain_cross_pol_dBi": -28.850410778029158,
+          "gain_total_dBi": -19.660804659291912,
+          "gain_co_pol_dBi": -20.306835108325462,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 224.0,
+          "realized_gain_total_dBi": -19.04728084958338,
+          "realized_gain_co_pol_dBi": -20.14748126511675,
+          "realized_gain_cross_pol_dBi": -25.548899231262226,
+          "gain_total_dBi": -18.45199977704324,
+          "gain_co_pol_dBi": -19.55220019257661,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 226.0,
+          "realized_gain_total_dBi": -18.001414153757796,
+          "realized_gain_co_pol_dBi": -19.58977117306276,
+          "realized_gain_cross_pol_dBi": -23.139776677991417,
+          "gain_total_dBi": -17.406133081217657,
+          "gain_co_pol_dBi": -18.994490100522622,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 228.0,
+          "realized_gain_total_dBi": -17.08895678274084,
+          "realized_gain_co_pol_dBi": -19.180718443837467,
+          "realized_gain_cross_pol_dBi": -21.265660907558185,
+          "gain_total_dBi": -16.4936757102007,
+          "gain_co_pol_dBi": -18.585437371297328,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 230.0,
+          "realized_gain_total_dBi": -16.279491940909566,
+          "realized_gain_co_pol_dBi": -18.874727309543363,
+          "realized_gain_cross_pol_dBi": -19.74875777478655,
+          "gain_total_dBi": -15.68421086836943,
+          "gain_co_pol_dBi": -18.279446237003224,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 232.0,
+          "realized_gain_total_dBi": -15.547622043488206,
+          "realized_gain_co_pol_dBi": -18.627217071525738,
+          "realized_gain_cross_pol_dBi": -18.48971524344989,
+          "gain_total_dBi": -14.952340970948068,
+          "gain_co_pol_dBi": -18.0319359989856,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 234.0,
+          "realized_gain_total_dBi": -14.874521036876843,
+          "realized_gain_co_pol_dBi": -18.39581039960691,
+          "realized_gain_cross_pol_dBi": -17.427674790219257,
+          "gain_total_dBi": -14.279239964336705,
+          "gain_co_pol_dBi": -17.80052932706677,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 236.0,
+          "realized_gain_total_dBi": -14.24774633341919,
+          "realized_gain_co_pol_dBi": -18.144097539653245,
+          "realized_gain_cross_pol_dBi": -16.522495370772855,
+          "gain_total_dBi": -13.652465260879055,
+          "gain_co_pol_dBi": -17.548816467113106,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 238.0,
+          "realized_gain_total_dBi": -13.660175622676249,
+          "realized_gain_co_pol_dBi": -17.846529087598423,
+          "realized_gain_cross_pol_dBi": -15.74597760335337,
+          "gain_total_dBi": -13.064894550136113,
+          "gain_co_pol_dBi": -17.251248015058287,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 240.0,
+          "realized_gain_total_dBi": -13.108497614540118,
+          "realized_gain_co_pol_dBi": -17.491816994399077,
+          "realized_gain_cross_pol_dBi": -15.077173041646933,
+          "gain_total_dBi": -12.51321654199998,
+          "gain_co_pol_dBi": -16.89653592185894,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 242.0,
+          "realized_gain_total_dBi": -12.591597091910492,
+          "realized_gain_co_pol_dBi": -17.08255517089277,
+          "realized_gain_cross_pol_dBi": -14.499724172000562,
+          "gain_total_dBi": -11.996316019370354,
+          "gain_co_pol_dBi": -16.487274098352636,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 244.0,
+          "realized_gain_total_dBi": -12.109108777641664,
+          "realized_gain_co_pol_dBi": -16.63094921110247,
+          "realized_gain_cross_pol_dBi": -14.000291052343952,
+          "gain_total_dBi": -11.513827705101527,
+          "gain_co_pol_dBi": -16.035668138562333,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 246.0,
+          "realized_gain_total_dBi": -11.660309872924632,
+          "realized_gain_co_pol_dBi": -16.1527905094419,
+          "realized_gain_cross_pol_dBi": -13.567597159537652,
+          "gain_total_dBi": -11.065028800384496,
+          "gain_co_pol_dBi": -15.557509436901762,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 248.0,
+          "realized_gain_total_dBi": -11.243410677300114,
+          "realized_gain_co_pol_dBi": -15.662243795588193,
+          "realized_gain_cross_pol_dBi": -13.191849144160726,
+          "gain_total_dBi": -10.648129604759976,
+          "gain_co_pol_dBi": -15.066962723048054,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 250.0,
+          "realized_gain_total_dBi": -10.855223931705694,
+          "realized_gain_co_pol_dBi": -15.168823062885169,
+          "realized_gain_cross_pol_dBi": -12.864395012854935,
+          "gain_total_dBi": -10.259942859165559,
+          "gain_co_pol_dBi": -14.573541990345031,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 252.0,
+          "realized_gain_total_dBi": -10.491156172398767,
+          "realized_gain_co_pol_dBi": -14.67656413768573,
+          "realized_gain_cross_pol_dBi": -12.577541171989235,
+          "gain_total_dBi": -9.89587509985863,
+          "gain_co_pol_dBi": -14.081283065145593,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 254.0,
+          "realized_gain_total_dBi": -10.145455585142356,
+          "realized_gain_co_pol_dBi": -14.184735553768675,
+          "realized_gain_cross_pol_dBi": -12.324476971287783,
+          "gain_total_dBi": -9.550174512602219,
+          "gain_co_pol_dBi": -13.589454481228538,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 256.0,
+          "realized_gain_total_dBi": -9.811651359962429,
+          "realized_gain_co_pol_dBi": -13.689376905703055,
+          "realized_gain_cross_pol_dBi": -12.09926885044873,
+          "gain_total_dBi": -9.216370287422292,
+          "gain_co_pol_dBi": -13.094095833162918,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 258.0,
+          "realized_gain_total_dBi": -9.483115682936312,
+          "realized_gain_co_pol_dBi": -13.185121478037484,
+          "realized_gain_cross_pol_dBi": -11.896892122186182,
+          "gain_total_dBi": -8.887834610396174,
+          "gain_co_pol_dBi": -12.589840405497348,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 260.0,
+          "realized_gain_total_dBi": -9.153668047190447,
+          "realized_gain_co_pol_dBi": -12.666910804383198,
+          "realized_gain_cross_pol_dBi": -11.71327126978759,
+          "gain_total_dBi": -8.558386974650308,
+          "gain_co_pol_dBi": -12.07162973184306,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 262.0,
+          "realized_gain_total_dBi": -8.818129370480165,
+          "realized_gain_co_pol_dBi": -12.131309431176629,
+          "realized_gain_cross_pol_dBi": -11.54530219572836,
+          "gain_total_dBi": -8.222848297940029,
+          "gain_co_pol_dBi": -11.53602835863649,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 264.0,
+          "realized_gain_total_dBi": -8.47273274792524,
+          "realized_gain_co_pol_dBi": -11.577231698174783,
+          "realized_gain_cross_pol_dBi": -11.390833597379292,
+          "gain_total_dBi": -7.877451675385104,
+          "gain_co_pol_dBi": -10.981950625634646,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 266.0,
+          "realized_gain_total_dBi": -8.115318419512286,
+          "realized_gain_co_pol_dBi": -11.006033227689434,
+          "realized_gain_cross_pol_dBi": -11.248589824701599,
+          "gain_total_dBi": -7.520037346972148,
+          "gain_co_pol_dBi": -10.410752155149297,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 268.0,
+          "realized_gain_total_dBi": -7.745282646290859,
+          "realized_gain_co_pol_dBi": -10.421073156257478,
+          "realized_gain_cross_pol_dBi": -11.118023528531218,
+          "gain_total_dBi": -7.15000157375072,
+          "gain_co_pol_dBi": -9.82579208371734,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 270.0,
+          "realized_gain_total_dBi": -7.363301806932427,
+          "realized_gain_co_pol_dBi": -9.826960180512792,
+          "realized_gain_cross_pol_dBi": -10.999092122000722,
+          "gain_total_dBi": -6.768020734392291,
+          "gain_co_pol_dBi": -9.231679107972653,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 272.0,
+          "realized_gain_total_dBi": -6.970896643792614,
+          "realized_gain_co_pol_dBi": -9.228717314046904,
+          "realized_gain_cross_pol_dBi": -10.891956945503852,
+          "gain_total_dBi": -6.375615571252476,
+          "gain_co_pol_dBi": -8.633436241506766,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 274.0,
+          "realized_gain_total_dBi": -6.5699242480699995,
+          "realized_gain_co_pol_dBi": -8.631046932833273,
+          "realized_gain_cross_pol_dBi": -10.796608569497133,
+          "gain_total_dBi": -5.974643175529862,
+          "gain_co_pol_dBi": -8.035765860293134,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 276.0,
+          "realized_gain_total_dBi": -6.162085220538942,
+          "realized_gain_co_pol_dBi": -8.037792989748292,
+          "realized_gain_cross_pol_dBi": -10.71242801846566,
+          "gain_total_dBi": -5.566804147998804,
+          "gain_co_pol_dBi": -7.442511917208154,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 278.0,
+          "realized_gain_total_dBi": -5.748518341063367,
+          "realized_gain_co_pol_dBi": -7.451623954206736,
+          "realized_gain_cross_pol_dBi": -10.637705674352421,
+          "gain_total_dBi": -5.153237268523228,
+          "gain_co_pol_dBi": -6.856342881666599,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 280.0,
+          "realized_gain_total_dBi": -5.329535645983533,
+          "realized_gain_co_pol_dBi": -6.873918217909827,
+          "realized_gain_cross_pol_dBi": -10.569162123530786,
+          "gain_total_dBi": -4.734254573443396,
+          "gain_co_pol_dBi": -6.2786371453696885,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 282.0,
+          "realized_gain_total_dBi": -4.904533532073979,
+          "realized_gain_co_pol_dBi": -6.304821125013611,
+          "realized_gain_cross_pol_dBi": -10.501552132623841,
+          "gain_total_dBi": -4.309252459533842,
+          "gain_co_pol_dBi": -5.709540052473473,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 284.0,
+          "realized_gain_total_dBi": -4.472099841078116,
+          "realized_gain_co_pol_dBi": -5.7434458812147575,
+          "realized_gain_cross_pol_dBi": -10.427482136111617,
+          "gain_total_dBi": -3.876818768537979,
+          "gain_co_pol_dBi": -5.14816480867462,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 286.0,
+          "realized_gain_total_dBi": -4.030316989548478,
+          "realized_gain_co_pol_dBi": -5.188194922979479,
+          "realized_gain_cross_pol_dBi": -10.337616269908752,
+          "gain_total_dBi": -3.43503591700834,
+          "gain_co_pol_dBi": -4.5929138504393405,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 288.0,
+          "realized_gain_total_dBi": -3.577231023035709,
+          "realized_gain_co_pol_dBi": -4.637174274510275,
+          "realized_gain_cross_pol_dBi": -10.221446184406407,
+          "gain_total_dBi": -2.981949950495572,
+          "gain_co_pol_dBi": -4.041893201970138,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 290.0,
+          "realized_gain_total_dBi": -3.111416132426341,
+          "realized_gain_co_pol_dBi": -4.088658587187442,
+          "realized_gain_cross_pol_dBi": -10.068698679347875,
+          "gain_total_dBi": -2.5161350598862042,
+          "gain_co_pol_dBi": -3.4933775146473045,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 292.0,
+          "realized_gain_total_dBi": -2.6325246037774983,
+          "realized_gain_co_pol_dBi": -3.541544274602724,
+          "realized_gain_cross_pol_dBi": -9.871219862262842,
+          "gain_total_dBi": -2.037243531237361,
+          "gain_co_pol_dBi": -2.9462632020625867,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 294.0,
+          "realized_gain_total_dBi": -2.1416932600459555,
+          "realized_gain_co_pol_dBi": -2.995713735192929,
+          "realized_gain_cross_pol_dBi": -9.624868564391004,
+          "gain_total_dBi": -1.546412187505818,
+          "gain_co_pol_dBi": -2.400432662652792,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 296.0,
+          "realized_gain_total_dBi": -1.6416973325822428,
+          "realized_gain_co_pol_dBi": -2.452237287677401,
+          "realized_gain_cross_pol_dBi": -9.33076488462986,
+          "gain_total_dBi": -1.0464162600421054,
+          "gain_co_pol_dBi": -1.8569562151372632,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 298.0,
+          "realized_gain_total_dBi": -1.1368032689002365,
+          "realized_gain_co_pol_dBi": -1.9133668594212954,
+          "realized_gain_cross_pol_dBi": -8.995373737253681,
+          "gain_total_dBi": -0.5415221963600988,
+          "gain_co_pol_dBi": -1.3180857868811582,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 300.0,
+          "realized_gain_total_dBi": -0.6323525969098096,
+          "realized_gain_co_pol_dBi": -1.3823207462675138,
+          "realized_gain_cross_pol_dBi": -8.62935670360536,
+          "gain_total_dBi": -0.03707152436967233,
+          "gain_co_pol_dBi": -0.7870396737273762,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 302.0,
+          "realized_gain_total_dBi": -0.13417658862128254,
+          "realized_gain_co_pol_dBi": -0.8629060846899177,
+          "realized_gain_cross_pol_dBi": -8.245627243268585,
+          "gain_total_dBi": 0.4611044839188552,
+          "gain_co_pol_dBi": -0.26762501214978035,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 304.0,
+          "realized_gain_total_dBi": 0.3520291217933651,
+          "realized_gain_co_pol_dBi": -0.3590579190476905,
+          "realized_gain_cross_pol_dBi": -7.857279746667517,
+          "gain_total_dBi": 0.9473101943335026,
+          "gain_co_pol_dBi": 0.2362231534924469,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 306.0,
+          "realized_gain_total_dBi": 0.8212532651912828,
+          "realized_gain_co_pol_dBi": 0.1256181423054576,
+          "realized_gain_cross_pol_dBi": -7.475950719567238,
+          "gain_total_dBi": 1.4165343377314206,
+          "gain_co_pol_dBi": 0.7208992148455953,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 308.0,
+          "realized_gain_total_dBi": 1.2695632934149534,
+          "realized_gain_co_pol_dBi": 0.5882263067611744,
+          "realized_gain_cross_pol_dBi": -7.110875795665414,
+          "gain_total_dBi": 1.8648443659550906,
+          "gain_co_pol_dBi": 1.1835073793013113,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 310.0,
+          "realized_gain_total_dBi": 1.6943123098511992,
+          "realized_gain_co_pol_dBi": 1.0268361013154412,
+          "realized_gain_cross_pol_dBi": -6.768637436393535,
+          "gain_total_dBi": 2.2895933823913364,
+          "gain_co_pol_dBi": 1.622117173855579,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 312.0,
+          "realized_gain_total_dBi": 2.094161536318995,
+          "realized_gain_co_pol_dBi": 1.4405920075454548,
+          "realized_gain_cross_pol_dBi": -6.453451002631587,
+          "gain_total_dBi": 2.6894426088591326,
+          "gain_co_pol_dBi": 2.035873080085592,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 314.0,
+          "realized_gain_total_dBi": 2.46894451380993,
+          "realized_gain_co_pol_dBi": 1.8296785366446289,
+          "realized_gain_cross_pol_dBi": -6.167795647691317,
+          "gain_total_dBi": 3.0642255863500676,
+          "gain_co_pol_dBi": 2.424959609184766,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 316.0,
+          "realized_gain_total_dBi": 2.819412479107805,
+          "realized_gain_co_pol_dBi": 2.1951586680263215,
+          "realized_gain_cross_pol_dBi": -5.91320740520934,
+          "gain_total_dBi": 3.4146935516479413,
+          "gain_co_pol_dBi": 2.7904397405664594,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 318.0,
+          "realized_gain_total_dBi": 3.146908011811031,
+          "realized_gain_co_pol_dBi": 2.538716182379435,
+          "realized_gain_cross_pol_dBi": -5.691076947831074,
+          "gain_total_dBi": 3.7421890843511685,
+          "gain_co_pol_dBi": 3.1339972549195734,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 320.0,
+          "realized_gain_total_dBi": 3.4530183714796947,
+          "realized_gain_co_pol_dBi": 2.862342528358541,
+          "realized_gain_cross_pol_dBi": -5.50332371677999,
+          "gain_total_dBi": 4.0482994440198325,
+          "gain_co_pol_dBi": 3.4576236008986783,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 322.0,
+          "realized_gain_total_dBi": 3.739260103679145,
+          "realized_gain_co_pol_dBi": 3.1680159392193854,
+          "realized_gain_cross_pol_dBi": -5.352857029929429,
+          "gain_total_dBi": 4.3345411762192825,
+          "gain_co_pol_dBi": 3.763297011759522,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 324.0,
+          "realized_gain_total_dBi": 4.006839986048453,
+          "realized_gain_co_pol_dBi": 3.457421972122126,
+          "realized_gain_cross_pol_dBi": -5.243787495631653,
+          "gain_total_dBi": 4.60212105858859,
+          "gain_co_pol_dBi": 4.052703044662263,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 326.0,
+          "realized_gain_total_dBi": 4.256522689351332,
+          "realized_gain_co_pol_dBi": 3.7317575660940423,
+          "realized_gain_cross_pol_dBi": -5.181411663067154,
+          "gain_total_dBi": 4.851803761891469,
+          "gain_co_pol_dBi": 4.327038638634179,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 328.0,
+          "realized_gain_total_dBi": 4.488614259527199,
+          "realized_gain_co_pol_dBi": 3.9916443488401523,
+          "realized_gain_cross_pol_dBi": -5.172043574761423,
+          "gain_total_dBi": 5.083895332067336,
+          "gain_co_pol_dBi": 4.58692542138029,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 330.0,
+          "realized_gain_total_dBi": 4.703047645618949,
+          "realized_gain_co_pol_dBi": 4.2371542597934475,
+          "realized_gain_cross_pol_dBi": -5.222794446614043,
+          "gain_total_dBi": 5.298328718159087,
+          "gain_co_pol_dBi": 4.832435332333585,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 332.0,
+          "realized_gain_total_dBi": 4.899538289944968,
+          "realized_gain_co_pol_dBi": 4.467927736909968,
+          "realized_gain_cross_pol_dBi": -5.341402435292758,
+          "gain_total_dBi": 5.494819362485105,
+          "gain_co_pol_dBi": 5.063208809450106,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 334.0,
+          "realized_gain_total_dBi": 5.077768907124444,
+          "realized_gain_co_pol_dBi": 4.683348364000663,
+          "realized_gain_cross_pol_dBi": -5.536196780645871,
+          "gain_total_dBi": 5.67304997966458,
+          "gain_co_pol_dBi": 5.2786294365408,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 336.0,
+          "realized_gain_total_dBi": 5.23756404532791,
+          "realized_gain_co_pol_dBi": 4.882732050750941,
+          "realized_gain_cross_pol_dBi": -5.816259454329822,
+          "gain_total_dBi": 5.832845117868048,
+          "gain_co_pol_dBi": 5.478013123291079,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 338.0,
+          "realized_gain_total_dBi": 5.379024384505918,
+          "realized_gain_co_pol_dBi": 5.065493491505549,
+          "realized_gain_cross_pol_dBi": -6.191837705723571,
+          "gain_total_dBi": 5.974305457046055,
+          "gain_co_pol_dBi": 5.6607745640456875,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 340.0,
+          "realized_gain_total_dBi": 5.502603757825389,
+          "realized_gain_co_pol_dBi": 5.231264430486448,
+          "realized_gain_cross_pol_dBi": -6.675075235260027,
+          "gain_total_dBi": 6.097884830365525,
+          "gain_co_pol_dBi": 5.826545503026585,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 342.0,
+          "realized_gain_total_dBi": 5.609124621406638,
+          "realized_gain_co_pol_dBi": 5.3799524870412005,
+          "realized_gain_cross_pol_dBi": -7.2811825942521935,
+          "gain_total_dBi": 6.204405693946776,
+          "gain_co_pol_dBi": 5.975233559581339,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 344.0,
+          "realized_gain_total_dBi": 5.699737662984062,
+          "realized_gain_co_pol_dBi": 5.511742030738875,
+          "realized_gain_cross_pol_dBi": -8.030286600199123,
+          "gain_total_dBi": 6.2950187355241995,
+          "gain_co_pol_dBi": 6.107023103279014,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 346.0,
+          "realized_gain_total_dBi": 5.775837594225312,
+          "realized_gain_co_pol_dBi": 5.6270476299316075,
+          "realized_gain_cross_pol_dBi": -8.950451708857818,
+          "gain_total_dBi": 6.371118666765448,
+          "gain_co_pol_dBi": 6.222328702471744,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 348.0,
+          "realized_gain_total_dBi": 5.8389502082376366,
+          "realized_gain_co_pol_dBi": 5.726435394515583,
+          "realized_gain_cross_pol_dBi": -10.082931799872327,
+          "gain_total_dBi": 6.434231280777772,
+          "gain_co_pol_dBi": 6.3217164670557215,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 350.0,
+          "realized_gain_total_dBi": 5.890606278988436,
+          "realized_gain_co_pol_dBi": 5.810528655296138,
+          "realized_gain_cross_pol_dBi": -11.492102355045153,
+          "gain_total_dBi": 6.485887351528573,
+          "gain_co_pol_dBi": 6.405809727836276,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 352.0,
+          "realized_gain_total_dBi": 5.932216634292925,
+          "realized_gain_co_pol_dBi": 5.87991290063742,
+          "realized_gain_cross_pol_dBi": -13.286425182175176,
+          "gain_total_dBi": 6.527497706833062,
+          "gain_co_pol_dBi": 6.475193973177556,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 354.0,
+          "realized_gain_total_dBi": 5.9649603916960645,
+          "realized_gain_co_pol_dBi": 5.935051808871248,
+          "realized_gain_cross_pol_dBi": -15.669870079580551,
+          "gain_total_dBi": 6.560241464236203,
+          "gain_co_pol_dBi": 6.530332881411384,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 356.0,
+          "realized_gain_total_dBi": 5.989695397185121,
+          "realized_gain_co_pol_dBi": 5.9762225066025305,
+          "realized_gain_cross_pol_dBi": -19.10027459200007,
+          "gain_total_dBi": 6.584976469725258,
+          "gain_co_pol_dBi": 6.571503579142668,
+          "source_phi_deg": 270
+        },
+        {
+          "planar_angle_deg": 358.0,
+          "realized_gain_total_dBi": 6.0068967563453075,
+          "realized_gain_co_pol_dBi": 6.003474569257264,
+          "realized_gain_cross_pol_dBi": -25.029619854220044,
+          "gain_total_dBi": 6.602177828885446,
+          "gain_co_pol_dBi": 6.598755641797402,
+          "source_phi_deg": 270
+        }
+      ],
+      "closure_at_360": {
+        "planar_angle_deg": 360.0,
+        "realized_gain_total_dBi": 6.016626357269636,
+        "realized_gain_co_pol_dBi": 6.016614253373115,
+        "realized_gain_cross_pol_dBi": -49.53197078618638,
+        "gain_total_dBi": 6.611907429809774,
+        "gain_co_pol_dBi": 6.611895325913252,
+        "source_phi_deg": 90
+      }
+    }
+  }
+}

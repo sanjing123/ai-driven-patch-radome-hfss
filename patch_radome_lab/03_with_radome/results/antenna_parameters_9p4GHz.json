@@ -1,0 +1,55 @@
+{
+  "setup": "Setup_Adaptive_9p4GHz : LastAdaptive",
+  "expressions": [
+    "AcceptedPower",
+    "BeamArea",
+    "FrontToBackRatio",
+    "IncidentPower",
+    "MaxU",
+    "PeakDirectivity",
+    "PeakGain",
+    "PeakRealizedGain",
+    "RadiatedPower",
+    "RadiationEfficiency",
+    "TotalEfficiency"
+  ],
+  "values": {
+    "PeakDirectivity": 5.427277624205997,
+    "PeakGain": 5.218129492503254,
+    "PeakRealizedGain": 4.549741738262928,
+    "BeamArea": [
+      2.3154641307860406
+    ],
+    "RadiatedPower": [
+      0.8383101061610017
+    ],
+    "AcceptedPower": [
+      0.8719104590734763
+    ],
+    "IncidentPower": [
+      0.9999999874829005
+    ],
+    "RadiationEfficiency": [
+      0.9614635280918873
+    ],
+    "TotalEfficiency": [
+      0.8383101166542127
+    ],
+    "MaxU": [
+      0.36204840965358287
+    ],
+    "FrontToBackRatio": [
+      357.95427154212376
+    ]
+  },
+  "keys": [],
+  "converted": {
+    "PeakDirectivity_dBi": 7.345820378272833,
+    "PeakGain_dBi": 7.175148523000029,
+    "PeakRealizedGain_dBi": 6.579867450459891,
+    "RadiationEfficiency_percent": 96.14635280918873,
+    "TotalEfficiency_percent": 83.83101166542127,
+    "power_balance_radiated_minus_accepted_W_per_W_incident": -0.03360035291247465
+  },
+  "source_note": "Raw HFSS Antenna Parameters; gain/directivity are linear power ratios, converted above to dBi. Efficiencies are ratios converted above to percent."
+}

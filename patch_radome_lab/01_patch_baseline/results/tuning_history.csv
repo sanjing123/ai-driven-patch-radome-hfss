@@ -1,0 +1,4 @@
+﻿iteration,Lp_mm,D_inset_mm,S11_at_9p4GHz_dB,worst_S11_9p3_9p5GHz_dB,minimum_S11_overview_dB,minimum_frequency_overview_GHz,minimum_S11_fine_band_dB,minimum_frequency_fine_band_GHz,Zin_at_9p4GHz_ohm
+00_initial,9.64mm,3.1mm,-4.36736,-3.57988,-9.67942,9.7000,-5.49913,9.5000,18.8803 - j34.7810
+01_length_only_Lp10p18,10.18mm,3.1mm,-13.27668,-9.32361,-36.27804,9.5500,-22.39528,9.5000,34.2257 - j9.4315
+02_length_Lp10p33,10.33mm,3.1mm,-19.84928,-13.02253,-23.32199,9.4500,-23.33363,9.4525,40.8137 + j1.0032

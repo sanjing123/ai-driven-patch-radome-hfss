@@ -1,0 +1,215 @@
+{
+  "design": "A0_Patch_NoRadome",
+  "final_variables": {
+    "Lg": "40mm",
+    "Wg": "40mm",
+    "h_sub": "1.575mm",
+    "t_cu": "0.035mm",
+    "Lp": "10.33mm",
+    "Wp": "12.6mm",
+    "wf": "4.9mm",
+    "D_inset": "3.1mm",
+    "G_slot": "1mm"
+  },
+  "s11": {
+    "overview": {
+      "points": 121,
+      "frequency_range_GHz": [
+        9.1,
+        9.7
+      ],
+      "minimum_S11_dB": -23.32198787790955,
+      "minimum_frequency_GHz": 9.45,
+      "worst_S11_9p3_9p5_dB": -13.022532030936059,
+      "worst_S11_frequency_GHz": 9.3,
+      "S11_at_9p4_dB": -19.849275442752166,
+      "minus10dB_crossings_GHz": [
+        9.222311400586026,
+        9.673644617539951
+      ],
+      "impedance_bandwidth_MHz": 451.33321695392505
+    },
+    "fine_band": {
+      "points": 81,
+      "frequency_range_GHz": [
+        9.3,
+        9.5
+      ],
+      "minimum_S11_dB": -23.333625246400764,
+      "minimum_frequency_GHz": 9.4525,
+      "worst_S11_9p3_9p5_dB": -13.022527698706208,
+      "worst_S11_frequency_GHz": 9.3,
+      "S11_at_9p4_dB": -19.849275442752166
+    }
+  },
+  "antenna_parameters_9p4GHz": {
+    "raw": {
+      "PeakDirectivity": 5.12257034654879,
+      "PeakGain": 5.11581546078047,
+      "PeakRealizedGain": 5.05441146605218,
+      "BeamArea": [
+        2.45319552812645
+      ],
+      "RadiatedPower": [
+        0.986694385819265
+      ],
+      "AcceptedPower": [
+        0.987997209956599
+      ],
+      "IncidentPower": [
+        0.999999987308465
+      ],
+      "RadiationEfficiency": [
+        0.998681348363938
+      ],
+      "TotalEfficiency": [
+        0.986694398341932
+      ],
+      "MaxU": [
+        0.402207803865035
+      ],
+      "FrontToBackRatio": [
+        51.0041359168829
+      ]
+    },
+    "converted": {
+      "PeakDirectivity_dBi": 7.094879311353479,
+      "PeakGain_dBi": 7.089148700892171,
+      "PeakRealizedGain_dBi": 7.036705937695144,
+      "RadiationEfficiency_percent": 99.86813483639379,
+      "TotalEfficiency_percent": 98.6694398341932,
+      "power_balance_radiated_minus_accepted_W_per_W_incident": -0.0013028241373339577
+    }
+  },
+  "port_mode": {
+    "frequency_GHz": 9.4,
+    "adaptive_complex_Gamma": {
+      "real": -0.10102082925835242,
+      "imag": 0.012163093814274432,
+      "magnitude": 0.10175042405405509,
+      "dB": -19.849275442752166
+    },
+    "port_mode_1": {
+      "renormalized_Zo_ohm": {
+        "real": 50.0,
+        "imag": 0.0
+      },
+      "effective_epsilon": {
+        "real": 1.9439171413446226,
+        "imag": 0.0
+      },
+      "propagation_constant_gamma_per_m": {
+        "real": 0.163762149567476,
+        "imag": 274.6792758116573
+      }
+    },
+    "note": "Complex Gamma equals S11 for the single renormalized 50-ohm wave port. Zo is the renormalized report value; Gamma is HFSS modal propagation constant alpha+j*beta in Np/m and rad/m."
+  },
+  "convergence": {
+    "status": "Normal Completion",
+    "num_adaptive_passes": 15,
+    "final_delta_s": 0.00471,
+    "sweeps": {
+      "Sweep_9p1_9p7_Overview": {
+        "sweep_type": "Interpolating",
+        "converged": true,
+        "s_matrix_error": 5e-05,
+        "passivity_error": null,
+        "frequency_basis_GHz": [
+          9.1,
+          9.1,
+          9.25,
+          9.4,
+          9.4,
+          9.475,
+          9.55,
+          9.625,
+          9.7,
+          9.7
+        ]
+      },
+      "Sweep_9p1_9p7_Overview_2": {
+        "sweep_type": "Interpolating",
+        "converged": true,
+        "s_matrix_error": 5e-05,
+        "passivity_error": null,
+        "frequency_basis_GHz": [
+          9.1,
+          9.1,
+          9.175,
+          9.25,
+          9.325,
+          9.4,
+          9.4,
+          9.475,
+          9.55,
+          9.625,
+          9.7,
+          9.7
+        ]
+      },
+      "Sweep_9p3_9p5_Fine": {
+        "sweep_type": "Interpolating",
+        "converged": true,
+        "s_matrix_error": 0.00198,
+        "passivity_error": null,
+        "frequency_basis_GHz": [
+          9.3,
+          9.3,
+          9.35,
+          9.4,
+          9.4,
+          9.45,
+          9.5,
+          9.5
+        ]
+      },
+      "Sweep_9p3_9p5_Fine_2": {
+        "sweep_type": "Interpolating",
+        "converged": true,
+        "s_matrix_error": 0.00196,
+        "passivity_error": null,
+        "frequency_basis_GHz": [
+          9.3,
+          9.3,
+          9.35,
+          9.4,
+          9.4,
+          9.45,
+          9.5,
+          9.5
+        ]
+      }
+    }
+  },
+  "realized_gain_pattern_summary_dBi": {
+    "E_plane_phi0": {
+      "RealizedGainTotal": {
+        "max_dBi": 7.036705937695143,
+        "at_theta_deg": 36.0
+      },
+      "RealizedGainTheta": {
+        "max_dBi": 7.036703822018218,
+        "at_theta_deg": 36.0
+      },
+      "RealizedGainPhi": {
+        "max_dBi": -38.859309402704426,
+        "at_theta_deg": 98.0
+      }
+    },
+    "H_plane_phi90": {
+      "RealizedGainTotal": {
+        "max_dBi": 6.468568522752137,
+        "at_theta_deg": 0.0
+      },
+      "RealizedGainTheta": {
+        "max_dBi": -4.05193161964326,
+        "at_theta_deg": 32.0
+      },
+      "RealizedGainPhi": {
+        "max_dBi": 6.468549502349869,
+        "at_theta_deg": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,459 @@
+{
+    "general": {
+        "pyaedt_version": "1.11.0",
+        "model_units": "mm",
+        "design_name": "A0_Patch_NoRadome",
+        "date": "15/12/2026 17:33:54",
+        "object_mapping": {
+            "227": "RadiatingSurface",
+            "255": "PortSheet_Feed"
+        },
+        "output_variables": {},
+        "variables": {
+            "Lg": "40.0mm",
+            "Wg": "40.0mm",
+            "h_sub": "1.575mm",
+            "t_cu": "0.035mm",
+            "Lp": "10.33mm",
+            "Wp": "12.6mm",
+            "wf": "4.9mm",
+            "D_inset": "3.1mm",
+            "G_slot": "1.0mm"
+        },
+        "postprocessing_variables": {}
+    },
+    "setups": {
+        "Setup_Adaptive_9p4GHz": {
+            "ID": 0,
+            "SetupType": 1,
+            "SolveType": "Single",
+            "Frequency": "9.4GHz",
+            "MaxDeltaS": 0.005,
+            "UseMatrixConv": false,
+            "MaximumPasses": 30,
+            "MinimumPasses": 1,
+            "MinimumConvergedPasses": 2,
+            "PercentRefinement": 30,
+            "IsEnabled": true,
+            "MeshLink": {
+                "ImportMesh": false
+            },
+            "BasisOrder": 1,
+            "DoLambdaRefine": true,
+            "DoMaterialLambda": true,
+            "SetLambdaTarget": false,
+            "Target": 0.3333,
+            "UseMaxTetIncrease": false,
+            "PortAccuracy": 2,
+            "UseABCOnPort": false,
+            "SetPortMinMaxTri": false,
+            "PortMinTri": 100,
+            "PortMaxTri": 500,
+            "DrivenSolverType": "Direct Solver",
+            "EnhancedLowFreqAccuracy": false,
+            "SaveRadFieldsOnly": false,
+            "SaveAnyFields": true,
+            "IESolverType": "Auto",
+            "LambdaTargetForIESolver": 0.15,
+            "UseDefaultLambdaTgtForIESolver": true,
+            "IE Solver Accuracy": "Balanced",
+            "InfiniteSphereSetup": -1,
+            "Sweeps": {
+                "NextUniqueID": 2,
+                "MoveBackwards": false,
+                "Sweep_9p1_9p7_Overview": {
+                    "ID": 0,
+                    "IsEnabled": true,
+                    "RangeType": "LinearCount",
+                    "RangeStart": "9.1GHz",
+                    "RangeEnd": "9.7GHz",
+                    "RangeCount": 121,
+                    "Type": "Interpolating",
+                    "SaveFields": false,
+                    "SaveRadFields": false,
+                    "InterpTolerance": 0.1,
+                    "InterpMaxSolns": 250,
+                    "InterpMinSolns": 0,
+                    "InterpMinSubranges": 1,
+                    "InterpUseS": true,
+                    "InterpUsePortImped": false,
+                    "InterpUsePropConst": true,
+                    "UseDerivativeConvergence": false,
+                    "InterpDerivTolerance": 0.2,
+                    "UseFullBasis": true,
+                    "EnforcePassivity": true,
+                    "PassivityErrorTolerance": 0.0001,
+                    "SMatrixOnlySolveMode": "Auto"
+                },
+                "Sweep_9p3_9p5_Fine": {
+                    "ID": 1,
+                    "IsEnabled": true,
+                    "RangeType": "LinearCount",
+                    "RangeStart": "9.3GHz",
+                    "RangeEnd": "9.5GHz",
+                    "RangeCount": 81,
+                    "Type": "Interpolating",
+                    "SaveFields": false,
+                    "SaveRadFields": false,
+                    "InterpTolerance": 0.05,
+                    "InterpMaxSolns": 250,
+                    "InterpMinSolns": 0,
+                    "InterpMinSubranges": 1,
+                    "InterpUseS": true,
+                    "InterpUsePortImped": false,
+                    "InterpUsePropConst": true,
+                    "UseDerivativeConvergence": false,
+                    "InterpDerivTolerance": 0.2,
+                    "UseFullBasis": true,
+                    "EnforcePassivity": true,
+                    "PassivityErrorTolerance": 0.0001,
+                    "SMatrixOnlySolveMode": "Auto"
+                }
+            },
+            "Sweep_9p1_9p7_Overview": {
+                "Type": "Interpolating",
+                "IsEnabled": true,
+                "RangeType": "LinearCount",
+                "RangeStart": "9.1GHz",
+                "RangeEnd": "9.7GHz",
+                "SaveSingleField": false,
+                "RangeCount": 121,
+                "RangeStep": "1MHz",
+                "RangeSamples": 11,
+                "SaveFields": false,
+                "SaveRadFields": false,
+                "GenerateFieldsForAllFreqs": false,
+                "InterpTolerance": 0.1,
+                "InterpMaxSolns": 250,
+                "InterpMinSolns": 0,
+                "InterpMinSubranges": 1,
+                "InterpUseS": true,
+                "InterpUsePortImped": false,
+                "InterpUsePropConst": true,
+                "UseDerivativeConvergence": false,
+                "InterpDerivTolerance": 0.2,
+                "EnforcePassivity": true,
+                "UseFullBasis": true,
+                "PassivityErrorTolerance": 0.0001,
+                "EnforceCausality": false,
+                "UseQ3DForDCSolve": false,
+                "SMatrixOnlySolveMode": "Auto",
+                "SMatrixOnlySolveAbove": "1MHz"
+            },
+            "Sweep_9p3_9p5_Fine": {
+                "Type": "Interpolating",
+                "IsEnabled": true,
+                "RangeType": "LinearCount",
+                "RangeStart": "9.3GHz",
+                "RangeEnd": "9.5GHz",
+                "SaveSingleField": false,
+                "RangeCount": 81,
+                "RangeStep": "1MHz",
+                "RangeSamples": 11,
+                "SaveFields": false,
+                "SaveRadFields": false,
+                "GenerateFieldsForAllFreqs": false,
+                "InterpTolerance": 0.05,
+                "InterpMaxSolns": 250,
+                "InterpMinSolns": 0,
+                "InterpMinSubranges": 1,
+                "InterpUseS": true,
+                "InterpUsePortImped": false,
+                "InterpUsePropConst": true,
+                "UseDerivativeConvergence": false,
+                "InterpDerivTolerance": 0.2,
+                "EnforcePassivity": true,
+                "UseFullBasis": true,
+                "PassivityErrorTolerance": 0.0001,
+                "EnforceCausality": false,
+                "UseQ3DForDCSolve": false,
+                "SMatrixOnlySolveMode": "Auto",
+                "SMatrixOnlySolveAbove": "1MHz"
+            }
+        }
+    },
+    "boundaries": {
+        "Open1": {
+            "ID": 0,
+            "BoundType": "Radiation",
+            "IsComponent": false,
+            "Objects": [
+                227
+            ],
+            "ParentBndID": -1,
+            "UseAdaptiveIE": false,
+            "IsFssReference": false,
+            "IsForPML": false
+        },
+        "WavePort_Feed_50ohm": {
+            "ID": 2,
+            "BoundType": "Wave Port",
+            "IsComponent": false,
+            "Objects": [
+                255
+            ],
+            "WavePortType": "Modal",
+            "NumModes": 1,
+            "PECCapPartID": -1,
+            "UseLineModeAlignment": false,
+            "DoDeembed": false,
+            "DeembedDist": "0mm",
+            "ParentBndID": -1,
+            "Modes": {
+                "Mode1": {
+                    "ModeNum": 1,
+                    "UseIntLine": true,
+                    "IntLine": {
+                        "GeometryPosition": [
+                            {
+                                "IsAttachedToEntity": true,
+                                "EntityID": 256,
+                                "FacetedBodyTriangleIndex": -1,
+                                "TriangleVertexIndex": -1,
+                                "hasXYZ": true,
+                                "PositionType": "EdgeCenter",
+                                "UParam": 0,
+                                "VParam": 0,
+                                "XPosition": "-20",
+                                "YPosition": "0",
+                                "ZPosition": "2.72004641033163e-15"
+                            },
+                            {
+                                "IsAttachedToEntity": true,
+                                "EntityID": 211,
+                                "FacetedBodyTriangleIndex": -1,
+                                "TriangleVertexIndex": -1,
+                                "hasXYZ": true,
+                                "PositionType": "EdgeCenter",
+                                "UParam": 0,
+                                "VParam": 0,
+                                "XPosition": "-20",
+                                "YPosition": "0",
+                                "ZPosition": "1.575"
+                            }
+                        ]
+                    },
+                    "AlignmentGroup": 0,
+                    "CharImp": "Zpi",
+                    "RenormImp": "50ohm"
+                }
+            },
+            "UseAnalyticAlignment": false,
+            "ShowReporterFilter": false,
+            "ReporterFilter": [
+                true
+            ]
+        }
+    },
+    "materials": {
+        "vacuum": {
+            "CoordinateSystemType": "Cartesian",
+            "BulkOrSurfaceType": 1,
+            "PhysicsTypes": {
+                "set": [
+                    "Electromagnetic"
+                ]
+            },
+            "AttachedData": {
+                "MatAppearanceData": {
+                    "property_data": "appearance_data",
+                    "Red": 230,
+                    "Green": 230,
+                    "Blue": 230,
+                    "Transparency": 0.949999988079071
+                }
+            },
+            "permittivity": "1",
+            "permeability": "1.0",
+            "conductivity": "0",
+            "dielectric_loss_tangent": "0",
+            "magnetic_loss_tangent": "0",
+            "thermal_conductivity": "0.01",
+            "mass_density": "0",
+            "specific_heat": "0",
+            "thermal_expansion_coefficient": "0",
+            "youngs_modulus": "0",
+            "poissons_ratio": "0",
+            "diffusivity": "0.8",
+            "molecular_mass": "0",
+            "viscosity": "0"
+        },
+        "Rogers_RT_duroid_5880_Dk2p20_Df0p0009": {
+            "CoordinateSystemType": "Cartesian",
+            "BulkOrSurfaceType": 1,
+            "PhysicsTypes": {
+                "set": [
+                    "Electromagnetic",
+                    "Thermal",
+                    "Structural"
+                ]
+            },
+            "AttachedData": {
+                "MatAppearanceData": {
+                    "property_data": "appearance_data",
+                    "Red": 210,
+                    "Green": 105,
+                    "Blue": 30,
+                    "Transparency": 0.0
+                }
+            },
+            "permittivity": "2.2",
+            "permeability": "1",
+            "conductivity": "0",
+            "dielectric_loss_tangent": "0.0009",
+            "magnetic_loss_tangent": "0",
+            "thermal_conductivity": "0.01",
+            "mass_density": "0",
+            "specific_heat": "0",
+            "youngs_modulus": "0",
+            "poissons_ratio": "0",
+            "thermal_expansion_coefficient": "0",
+            "diffusivity": "0.8",
+            "molecular_mass": "0",
+            "viscosity": "0"
+        },
+        "Copper_Annealed_58MSpm": {
+            "CoordinateSystemType": "Cartesian",
+            "BulkOrSurfaceType": 1,
+            "PhysicsTypes": {
+                "set": [
+                    "Electromagnetic",
+                    "Thermal",
+                    "Structural"
+                ]
+            },
+            "AttachedData": {
+                "MatAppearanceData": {
+                    "property_data": "appearance_data",
+                    "Red": 0,
+                    "Green": 100,
+                    "Blue": 0,
+                    "Transparency": 0.0
+                }
+            },
+            "permittivity": "1",
+            "permeability": "1",
+            "conductivity": "58000000",
+            "dielectric_loss_tangent": "0",
+            "magnetic_loss_tangent": "0",
+            "thermal_conductivity": "0.01",
+            "mass_density": "0",
+            "specific_heat": "0",
+            "youngs_modulus": "0",
+            "poissons_ratio": "0",
+            "thermal_expansion_coefficient": "0",
+            "diffusivity": "0.8",
+            "molecular_mass": "0",
+            "viscosity": "0"
+        },
+        "pec": {
+            "CoordinateSystemType": "Cartesian",
+            "BulkOrSurfaceType": 1,
+            "PhysicsTypes": {
+                "set": [
+                    "Electromagnetic"
+                ]
+            },
+            "AttachedData": {
+                "MatAppearanceData": {
+                    "property_data": "appearance_data",
+                    "Red": 247,
+                    "Green": 242,
+                    "Blue": 232
+                }
+            },
+            "conductivity": "1e+30",
+            "permittivity": "1.0",
+            "permeability": "1.0",
+            "dielectric_loss_tangent": "0",
+            "magnetic_loss_tangent": "0",
+            "thermal_conductivity": "0.01",
+            "mass_density": "0",
+            "specific_heat": "0",
+            "thermal_expansion_coefficient": "0",
+            "youngs_modulus": "0",
+            "poissons_ratio": "0",
+            "diffusivity": "0.8",
+            "molecular_mass": "0",
+            "viscosity": "0"
+        }
+    },
+    "objects": {
+        "RadiatingSurface": {
+            "Material": "vacuum",
+            "SolveInside": true,
+            "Model": true,
+            "Group": "Model",
+            "Transparency": 0.92,
+            "Color": [
+                255,
+                0,
+                0
+            ],
+            "CoordinateSystem": "Global"
+        },
+        "PortSheet_Feed": {
+            "Model": true,
+            "Group": "Model",
+            "Transparency": 0.8,
+            "Color": [
+                230,
+                230,
+                230
+            ],
+            "CoordinateSystem": "Global"
+        },
+        "Substrate_Rogers5880": {
+            "Material": "rogers_rt_duroid_5880_dk2p20_df0p0009",
+            "SolveInside": true,
+            "Model": true,
+            "Group": "Model",
+            "Transparency": 0.35,
+            "Color": [
+                35,
+                160,
+                115
+            ],
+            "CoordinateSystem": "Global"
+        },
+        "Ground_Copper": {
+            "Material": "copper_annealed_58mspm",
+            "SolveInside": false,
+            "Model": true,
+            "Group": "Model",
+            "Transparency": 0.0,
+            "Color": [
+                184,
+                115,
+                51
+            ],
+            "CoordinateSystem": "Global"
+        },
+        "Patch_Radiating": {
+            "Material": "copper_annealed_58mspm",
+            "SolveInside": false,
+            "Model": true,
+            "Group": "Model",
+            "Transparency": 0.0,
+            "Color": [
+                255,
+                140,
+                35
+            ],
+            "CoordinateSystem": "Global"
+        },
+        "PEC_PortBacking": {
+            "Material": "pec",
+            "SolveInside": false,
+            "Model": true,
+            "Group": "Model",
+            "Transparency": 0.72,
+            "Color": [
+                120,
+                120,
+                120
+            ],
+            "CoordinateSystem": "Global"
+        }
+    }
+}

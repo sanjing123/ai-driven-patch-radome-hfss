@@ -1,0 +1,29 @@
+# Parametric hollow hemispherical radome shell for Stage 2.
+# Sculta-Pipe 0.4.7; intrinsic coordinates are millimetres and Z is up.
+# This script creates GEOMETRY ONLY. The display material below is only for
+# rendering and must not be treated as an HFSS dielectric assignment.
+
+units("mm")
+
+R_out = 35.0                 # outer spherical radius, mm
+R_in = 33.5                  # inner spherical radius, mm
+wall_t = R_out - R_in        # nominal radial/normal wall thickness = 1.5 mm
+
+# Sculta 0.4.7 accepts sphere segs 4..96 and rings 3..48. Use both maxima:
+# 96 azimuth segments (3.75 deg) and 48 latitude bands (3.75 deg).
+segs = 96
+rings = 48
+
+# Concentric spheres, then remove the inner sphere to leave an enclosed void.
+_outer = sphere(R_out, segs=segs, rings=rings)
+_inner = sphere(R_in, segs=segs, rings=rings)
+_spherical_shell = _outer | cut(_inner)
+
+# Remove everything below z=0. The cut plane closes the thin wall with a
+# planar annular end face at the equator and opens the lower hemisphere.
+_cut_half = R_out + 10.0
+_lower_halfspace = box(2.0 * _cut_half, 2.0 * _cut_half, _cut_half, at=(0.0, 0.0, -0.5 * _cut_half))
+dome = _spherical_shell | cut(_lower_halfspace)
+
+# Cosmetic preview material only; no electromagnetic Dk/Df is encoded here.
+dome = dome | mat("Radome_DisplayOnly", color=(0.22, 0.57, 0.82), metallic=0.0, roughness=0.38, alpha=1.0)

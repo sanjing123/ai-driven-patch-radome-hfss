@@ -1,0 +1,268 @@
+{
+  "states": {
+    "A0": "Patch_Radome_Stage1 / A0_Patch_NoRadome",
+    "A1": "Patch_Radome_WithDome / A1_Patch_WithDome"
+  },
+  "frequency_GHz": 9.4,
+  "s11": {
+    "A0_overview": {
+      "minimum_S11_dB": -23.32198787790955,
+      "minimum_frequency_GHz": 9.45,
+      "worst_S11_9p3_9p5_dB": -13.022532030936059,
+      "worst_frequency_GHz": 9.3,
+      "S11_at_9p4_dB": -19.849275442752166,
+      "Zin_at_9p4_real_ohm": 40.81372030118883,
+      "Zin_at_9p4_imag_ohm": 1.0032287948545722,
+      "minus10dB_crossings_GHz": [
+        9.222311400586026,
+        9.673644617539951
+      ],
+      "minus10dB_bandwidth_MHz": 451.33321695392505
+    },
+    "A1_overview": {
+      "minimum_S11_dB": -9.745277999823195,
+      "minimum_frequency_GHz": 9.49,
+      "worst_S11_9p3_9p5_dB": -6.6272713874178955,
+      "worst_frequency_GHz": 9.3,
+      "S11_at_9p4_dB": -8.670126746194883,
+      "Zin_at_9p4_real_ohm": 23.481372243261436,
+      "Zin_at_9p4_imag_ohm": 5.908047022587616,
+      "minus10dB_crossings_GHz": [],
+      "minus10dB_bandwidth_MHz": null
+    },
+    "A0_fine_min": {
+      "S11_dB": -23.333625246400764,
+      "frequency_GHz": 9.4525
+    },
+    "A1_fine_min": {
+      "S11_dB": -9.745577980013852,
+      "frequency_GHz": 9.4925
+    },
+    "resonance_shift_MHz_A1_minus_A0": 39.99999999999915,
+    "minimum_depth_change_dB_A1_minus_A0": 13.588047266386912,
+    "delta_S11_at_9p4_dB_A1_minus_A0": 11.179148696557283,
+    "VSWR50_at_9p4": {
+      "A0": 1.2265526792971806,
+      "A1": 2.1673016087534034
+    }
+  },
+  "antenna_parameters_9p4": {
+    "A0_raw": {
+      "PeakDirectivity": 5.12257034654879,
+      "PeakGain": 5.11581546078047,
+      "PeakRealizedGain": 5.05441146605218,
+      "BeamArea": [
+        2.45319552812645
+      ],
+      "RadiatedPower": [
+        0.986694385819265
+      ],
+      "AcceptedPower": [
+        0.987997209956599
+      ],
+      "IncidentPower": [
+        0.999999987308465
+      ],
+      "RadiationEfficiency": [
+        0.998681348363938
+      ],
+      "TotalEfficiency": [
+        0.986694398341932
+      ],
+      "MaxU": [
+        0.402207803865035
+      ],
+      "FrontToBackRatio": [
+        51.0041359168829
+      ]
+    },
+    "A1_raw": {
+      "PeakDirectivity": 5.427277624205997,
+      "PeakGain": 5.218129492503254,
+      "PeakRealizedGain": 4.549741738262928,
+      "BeamArea": [
+        2.3154641307860406
+      ],
+      "RadiatedPower": [
+        0.8383101061610017
+      ],
+      "AcceptedPower": [
+        0.8719104590734763
+      ],
+      "IncidentPower": [
+        0.9999999874829005
+      ],
+      "RadiationEfficiency": [
+        0.9614635280918873
+      ],
+      "TotalEfficiency": [
+        0.8383101166542127
+      ],
+      "MaxU": [
+        0.36204840965358287
+      ],
+      "FrontToBackRatio": [
+        357.95427154212376
+      ]
+    },
+    "A0_converted": {
+      "PeakDirectivity_dBi": 7.094879311353479,
+      "PeakGain_dBi": 7.089148700892171,
+      "PeakRealizedGain_dBi": 7.036705937695144,
+      "RadiationEfficiency_percent": 99.86813483639379,
+      "TotalEfficiency_percent": 98.6694398341932,
+      "power_balance_radiated_minus_accepted_W_per_W_incident": -0.0013028241373339577
+    },
+    "A1_converted": {
+      "PeakDirectivity_dBi": 7.345820378272833,
+      "PeakGain_dBi": 7.175148523000029,
+      "PeakRealizedGain_dBi": 6.579867450459891,
+      "RadiationEfficiency_percent": 96.14635280918873,
+      "TotalEfficiency_percent": 83.83101166542127,
+      "power_balance_radiated_minus_accepted_W_per_W_incident": -0.03360035291247465
+    },
+    "changes_A1_minus_A0": {
+      "PeakDirectivity_dB": 0.2509410669193546,
+      "PeakGain_dB": 0.08599982210785839,
+      "PeakRealizedGain_dB": -0.45683848723525333,
+      "RadiationEfficiency_percentage_points": -3.721782027205066,
+      "TotalEfficiency_percentage_points": -14.838428168771927
+    }
+  },
+  "patterns": {
+    "A0": {
+      "E_plane_xz": {
+        "peak_direction_alpha_deg": 36.0,
+        "peak_realized_gain_dBi": 7.036705937695143,
+        "half_power_threshold_dBi": 4.026405981055332,
+        "hpbw_deg": 120.94999999989,
+        "half_power_boundaries_unwrapped_deg": [
+          -55.59000000008041,
+          65.35999999980959
+        ],
+        "broadside_realized_gain_dBi": 6.468568522752129,
+        "back_realized_gain_dBi": -11.16783527416177,
+        "strongest_sidelobe": {
+          "alpha_deg": 246.0,
+          "gain_dBi": -3.2023625198557326,
+          "relative_to_peak_dB": -10.239068457550875
+        },
+        "second_sidelobe": {
+          "alpha_deg": 146.0,
+          "gain_dBi": -6.907769109856426,
+          "relative_to_peak_dB": -13.94447504755157
+        },
+        "deepest_null": {
+          "alpha_deg": 170.0,
+          "gain_dBi": -28.34535994303359
+        }
+      },
+      "H_plane_yz": {
+        "peak_direction_alpha_deg": 354.0,
+        "peak_realized_gain_dBi": 6.496308958456832,
+        "half_power_threshold_dBi": 3.48600900181702,
+        "hpbw_deg": 92.01999999991631,
+        "half_power_boundaries_unwrapped_deg": [
+          314.25999999987243,
+          406.27999999978874
+        ],
+        "broadside_realized_gain_dBi": 6.468568522752137,
+        "back_realized_gain_dBi": -11.167835274161762,
+        "strongest_sidelobe": {
+          "alpha_deg": 180.0,
+          "gain_dBi": -11.167835274161762,
+          "relative_to_peak_dB": -17.664144232618593
+        },
+        "second_sidelobe": null,
+        "deepest_null": {
+          "alpha_deg": 146.0,
+          "gain_dBi": -24.446069470546146
+        }
+      }
+    },
+    "A1": {
+      "E_plane_xz": {
+        "peak_direction_alpha_deg": 29.999999999999996,
+        "peak_realized_gain_dBi": 6.579867450459891,
+        "half_power_threshold_dBi": 3.5695674938200788,
+        "hpbw_deg": 107.67999999990207,
+        "half_power_boundaries_unwrapped_deg": [
+          -42.15000000009809,
+          65.52999999980398
+        ],
+        "broadside_realized_gain_dBi": 6.016626357269636,
+        "back_realized_gain_dBi": -15.311168536433296,
+        "strongest_sidelobe": {
+          "alpha_deg": 194.0,
+          "gain_dBi": -9.302702722079149,
+          "relative_to_peak_dB": -15.88257017253904
+        },
+        "second_sidelobe": {
+          "alpha_deg": 154.0,
+          "gain_dBi": -10.776674530224001,
+          "relative_to_peak_dB": -17.356541980683893
+        },
+        "deepest_null": {
+          "alpha_deg": 174.0,
+          "gain_dBi": -23.124488493679202
+        }
+      },
+      "H_plane_yz": {
+        "peak_direction_alpha_deg": 2.0,
+        "peak_realized_gain_dBi": 6.0185337477303404,
+        "half_power_threshold_dBi": 3.0082337910905284,
+        "hpbw_deg": 85.52999999992221,
+        "half_power_boundaries_unwrapped_deg": [
+          -42.84000000012293,
+          42.689999999799284
+        ],
+        "broadside_realized_gain_dBi": 6.016626357269636,
+        "back_realized_gain_dBi": -15.311168536433279,
+        "strongest_sidelobe": {
+          "alpha_deg": 184.0,
+          "gain_dBi": -15.297500397997776,
+          "relative_to_peak_dB": -21.316034145728118
+        },
+        "second_sidelobe": {
+          "alpha_deg": 176.0,
+          "gain_dBi": -15.309841164685709,
+          "relative_to_peak_dB": -21.32837491241605
+        },
+        "deepest_null": {
+          "alpha_deg": 214.0,
+          "gain_dBi": -25.093039411345003
+        }
+      }
+    },
+    "cross_pol_half_cut": {
+      "A0": {
+        "E_plane": {
+          "max_dBi": -38.859309402704426,
+          "at_theta_deg": 98.0,
+          "broadside_dBi": -47.11708712303331
+        },
+        "H_plane": {
+          "max_dBi": -4.05193161964326,
+          "at_theta_deg": 32.0,
+          "broadside_dBi": -47.117087123034054
+        }
+      },
+      "A1": {
+        "E_plane": {
+          "max_dBi": -45.0741387835147,
+          "at_theta_deg": 48.0,
+          "broadside_dBi": -49.53197078618543
+        },
+        "H_plane": {
+          "max_dBi": -5.23656037176098,
+          "at_theta_deg": 32.0,
+          "broadside_dBi": -49.53197078618638
+        }
+      }
+    }
+  },
+  "convergence": {
+    "A0": "15 completed adaptive passes on final strict setup; Delta S pass 14 = 0.00482, pass 15 = 0.00471; both sweeps converged",
+    "A1": "Direct solver completed passes 1-10 then hf3d exited at pass 11. Resumed same saved mesh with iterative DCS-L2, 8 cores; completed pass 11 = 0.00634, pass 12 = 0.002991, pass 13 = 0.002127; Normal Completion; both sweeps converged"
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "file": {
+    "name": "dome.stl",
+    "format": "binary STL",
+    "header": "sculta-core 0.4 binary STL",
+    "bytes": 460884,
+    "bytes_expected_from_count": 460884,
+    "sha256_recorded_in_model_card": true
+  },
+  "mesh": {
+    "triangles": 9216,
+    "triangle_vertex_records": 27648,
+    "welded_vertices": 4610,
+    "unique_undirected_edges": 13824,
+    "bbox_min_mm": [
+      -35.0,
+      -35.0,
+      0.0
+    ],
+    "bbox_max_mm": [
+      35.0,
+      35.0,
+      35.0
+    ],
+    "size_mm": [
+      70.0,
+      70.0,
+      35.0
+    ],
+    "stored_normals_unit_length_range": [
+      0.9999999657073007,
+      1.0000000287474098
+    ],
+    "stored_vs_geometric_normal_min_dot": 0.9999999999978132,
+    "degenerate_triangles_area_le_1e_12": 0,
+    "triangle_area_mm2_min_median_max": [
+      0.15706806701198237,
+      1.7674692140602604,
+      2.622818769003687
+    ],
+    "surface_area_mm2": 15057.616932847082,
+    "analytic_surface_area_mm2": 15071.005357433636
+  },
+  "topology": {
+    "connected_components": 1,
+    "all_vertices_connected": true,
+    "boundary_edges": 0,
+    "normal_manifold_edges_count2": 13824,
+    "nonmanifold_edges_count_gt2": 0,
+    "edges_with_opposite_orientations": 13824,
+    "edges_with_inconsistent_orientation": 0,
+    "nonmanifold_vertices": 0,
+    "euler_characteristic_V_minus_E_plus_F": 2,
+    "genus": 0,
+    "watertight": true,
+    "duplicate_undirected_triangles": 0
+  },
+  "orientation_and_volume": {
+    "signed_volume_mm3": 11037.898327733754,
+    "positive_volume": true,
+    "analytic_smooth_hemispherical_shell_volume_mm3": 11057.620742472673,
+    "mesh_to_smooth_volume_ratio": 0.99821639616711,
+    "signed_volume_relative_difference_percent": -0.17836038328900533
+  },
+  "self_intersection": {
+    "method": "cKDTree bounding-sphere broad phase; AABB filter; separating-axis test on every non-adjacent candidate pair (two face normals, nine edge-edge cross products, and six in-plane edge normals for exact coplanar handling); pairs sharing a welded vertex excluded as valid manifold neighbors",
+    "broad_phase_radius_mm": 3.414230120625901,
+    "bounding_sphere_candidates": 298863,
+    "after_aabb_and_shared_vertex_filter": 15547,
+    "intersecting_nonadjacent_triangle_pairs": 0
+  },
+  "vertices_by_radius": {
+    "outer_count": 2305,
+    "inner_count": 2305,
+    "outer_radius_min_max_mm": [
+      34.99999840450428,
+      35.00000177692065
+    ],
+    "inner_radius_min_max_mm": [
+      33.49999831203534,
+      33.50000161634842
+    ]
+  },
+  "wall_thickness_from_exported_facets": {
+    "method": "Moller-Trumbore intersections of rays from the cavity origin with the exported surface triangles; two positive hits per ray are inner and outer surfaces",
+    "dense_ray_count": 672,
+    "rays_with_exactly_two_hits": 678,
+    "inner_hit_radius_min_max_mm": [
+      33.464155587380766,
+      33.5
+    ],
+    "outer_hit_radius_min_max_mm": [
+      34.96255032156745,
+      35.0
+    ],
+    "radial_gap_min_mm": 1.4983937281815756,
+    "radial_gap_p05_mm": 1.4984019028099542,
+    "radial_gap_median_mm": 1.4989234501333613,
+    "radial_gap_p95_mm": 1.499197887438676,
+    "radial_gap_max_mm": 1.5000000000000142,
+    "max_abs_deviation_from_nominal_1p5_mm": 0.0016062718184244318,
+    "selected_samples": [
+      {
+        "category": "apex",
+        "theta_deg": 0.0,
+        "phi_deg": 0.0,
+        "inner_hit_radius_mm": 33.49999999999998,
+        "outer_hit_radius_mm": 34.99999999999999,
+        "radial_gap_mm": 1.5000000000000142
+      },
+      {
+        "category": "bottom_rim_at_vertex_azimuth",
+        "theta_deg": 90.0,
+        "phi_deg": 0.0,
+        "inner_hit_radius_mm": 33.5,
+        "outer_hit_radius_mm": 35.0,
+        "radial_gap_mm": 1.5
+      },
+      {
+        "category": "bottom_rim_between_vertex_azimuths",
+        "theta_deg": 90.0,
+        "phi_deg": 1.875,
+        "inner_hit_radius_mm": 33.482062839074004,
+        "outer_hit_radius_mm": 34.98126144708637,
+        "radial_gap_mm": 1.4991986080123638
+      },
+      {
+        "category": "interior_latitude",
+        "theta_deg": 24.375,
+        "phi_deg": 1.875,
+        "inner_hit_radius_mm": 33.47900883058247,
+        "outer_hit_radius_mm": 34.97807009250284,
+        "radial_gap_mm": 1.4990612619203674
+      },
+      {
+        "category": "interior_latitude",
+        "theta_deg": 46.875,
+        "phi_deg": 1.875,
+        "inner_hit_radius_mm": 33.472512563666264,
+        "outer_hit_radius_mm": 34.97128117134694,
+        "radial_gap_mm": 1.4987686076806739
+      },
+      {
+        "category": "interior_latitude",
+        "theta_deg": 69.375,
+        "phi_deg": 1.875,
+        "inner_hit_radius_mm": 33.46635950533704,
+        "outer_hit_radius_mm": 34.96485482474687,
+        "radial_gap_mm": 1.4984953194098338
+      }
+    ]
+  },
+  "radial_section_from_exported_mesh": {
+    "plane": "y=0 mm",
+    "unique_segments": 98,
+    "outer_segments": 48,
+    "inner_segments": 48,
+    "bottom_rim_segments": 2,
+    "other_segments": 0,
+    "image": "dome_section_radial.png"
+  }
+}

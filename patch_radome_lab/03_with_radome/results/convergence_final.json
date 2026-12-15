@@ -1,0 +1,130 @@
+{
+  "final_status": "Normal Completion",
+  "completed_adaptive_passes": 13,
+  "solver_recovery": {
+    "initial": "Direct Solver completed passes 1-10; hf3d process exited at pass 11 (0xC0000409).",
+    "resumed": "Same saved adaptive mesh; DrivenSolverType switched to Iterative Solver; native profile reports DCS-L2, 8 cores.",
+    "convergence_criteria_changed": false
+  },
+  "criteria": {
+    "MaxDeltaS": 0.005,
+    "MinimumConvergedPasses": 2,
+    "MaximumPasses": 30
+  },
+  "passes": [
+    {
+      "step": "Adaptive Pass 1",
+      "freq": 9.4,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.338e-02 and propagation constant is   1.611e+02"
+    },
+    {
+      "step": "Adaptive Pass 2",
+      "freq": 9.4,
+      "delta_s_max": 1.03021,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.322e-02 and propagation constant is   1.611e+02"
+    },
+    {
+      "step": "Adaptive Pass 3",
+      "freq": 9.4,
+      "delta_s_max": 0.48121,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.241e-02 and propagation constant is   1.612e+02"
+    },
+    {
+      "step": "Adaptive Pass 4",
+      "freq": 9.4,
+      "delta_s_max": 0.38061,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.210e-02 and propagation constant is   1.612e+02"
+    },
+    {
+      "step": "Adaptive Pass 5",
+      "freq": 9.4,
+      "delta_s_max": 0.17577,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.211e-02 and propagation constant is   1.612e+02"
+    },
+    {
+      "step": "Adaptive Pass 6",
+      "freq": 9.4,
+      "delta_s_max": 0.10598,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.209e-02 and propagation constant is   1.612e+02"
+    },
+    {
+      "step": "Adaptive Pass 7",
+      "freq": 9.4,
+      "delta_s_max": 0.05139,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.192e-02 and propagation constant is   1.612e+02"
+    },
+    {
+      "step": "Adaptive Pass 8",
+      "freq": 9.4,
+      "delta_s_max": 0.02367,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.182e-02 and propagation constant is   1.612e+02, Switching to mixed precision to save memory\n"
+    },
+    {
+      "step": "Adaptive Pass 9",
+      "freq": 9.4,
+      "delta_s_max": 0.01519,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.184e-02 and propagation constant is   1.612e+02, Switching to mixed precision to save memory\n"
+    },
+    {
+      "step": "Adaptive Pass 10",
+      "freq": 9.4,
+      "delta_s_max": 0.01058,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.207e-02 and propagation constant is   1.612e+02, Switching to mixed precision to save memory\n"
+    },
+    {
+      "step": "Adaptive Pass 11 (iterative continuation)",
+      "freq": 9.4,
+      "delta_s_max": 0.00634,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.191e-02 and propagation constant is   1.612e+02"
+    },
+    {
+      "step": "Adaptive Pass 12",
+      "freq": 9.4,
+      "delta_s_max": 0.00299,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.180e-02 and propagation constant is   1.612e+02"
+    },
+    {
+      "step": "Adaptive Pass 13",
+      "freq": 9.4,
+      "delta_s_max": 0.00213,
+      "info": "Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.186e-02 and propagation constant is   1.612e+02"
+    }
+  ],
+  "frequency_sweeps": {
+    "Sweep_9p1_9p7_Overview": {
+      "sweep_type": "Interpolating",
+      "converged": true,
+      "s_matrix_error": 0.0001,
+      "passivity_error": null,
+      "frequency_basis_GHz": [
+        9.1,
+        9.1,
+        9.175,
+        9.25,
+        9.325,
+        9.4,
+        9.4,
+        9.55,
+        9.7,
+        9.7
+      ]
+    },
+    "Sweep_9p3_9p5_Fine": {
+      "sweep_type": "Interpolating",
+      "converged": true,
+      "s_matrix_error": 0.00244,
+      "passivity_error": null,
+      "frequency_basis_GHz": [
+        9.3,
+        9.3,
+        9.35,
+        9.4,
+        9.4,
+        9.45,
+        9.5,
+        9.5
+      ]
+    }
+  },
+  "note": "The raw AEDT/PyAEDT profile combines the failed direct attempt and successful iterative continuation. This file lists completed passes only; convergence_adaptive.json remains the untouched raw parse."
+}

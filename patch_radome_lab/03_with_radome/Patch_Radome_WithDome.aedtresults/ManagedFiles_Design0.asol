@@ -1,0 +1,6 @@
+IsBigEndian false
+$begin 'ManagedFiles'
+	ValidationCache[2: 'HDR3EBB12464179732950121.tmp', 'VI3EBB12464179732950122.tmp']
+	radfld[0:]
+	svcache[4: 'HDR3AD712464179732919610.tmp', 'min56D012464179733138957.tmp', 'min56D012464179733138958.tmp', 'min56D012464179733138959.tmp']
+$end 'ManagedFiles'

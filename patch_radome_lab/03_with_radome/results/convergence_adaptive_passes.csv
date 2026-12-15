@@ -1,0 +1,14 @@
+﻿adaptive_step,frequency_GHz,max_mag_delta_S
+Adaptive Pass 1,9.4,
+Adaptive Pass 2,9.4,1.03021
+Adaptive Pass 3,9.4,0.48121
+Adaptive Pass 4,9.4,0.38061
+Adaptive Pass 5,9.4,0.17577
+Adaptive Pass 6,9.4,0.10598
+Adaptive Pass 7,9.4,0.05139
+Adaptive Pass 8,9.4,0.02367
+Adaptive Pass 9,9.4,0.01519
+Adaptive Pass 10,9.4,0.01058
+Adaptive Pass 11 (iterative continuation),9.4,0.00634
+Adaptive Pass 12,9.4,0.00299
+Adaptive Pass 13,9.4,0.00213

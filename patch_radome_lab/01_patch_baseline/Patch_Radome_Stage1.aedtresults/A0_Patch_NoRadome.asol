@@ -1,0 +1,504 @@
+$begin '$base_index$'
+  $begin 'properties'
+    all_levels=000000000000
+    time(year=000000002026, month=000000000012, day=000000000015, hour=000000000017, min=000000000033, sec=000000000036)
+    version=000000000000
+  $end 'properties'
+  $begin '$base_index$'
+    $index$(pos=000000017870, lin=000000000482, lvl=000000000000)
+  $end '$base_index$'
+$end '$base_index$'
+$begin 'SolutionBlock1'
+	ProductName=''
+	CircuitName='A0_Patch_NoRadome'
+	VersionID=162
+	PostProcess=false
+	LossLess=true
+	NextUniqueID=477
+	MoveBackwards=false
+	$begin 'VariationIDs'
+		Map(V='D_inset=\'3.1000000000000001mm\' G_slot=\'1mm\' h_sub=\'1.575mm\' Lg=\'40mm\' Lp=\'10.18mm\' t_cu=\'0.035000000000000003mm\' wf=\'4.9000000000000004mm\' Wg=\'40mm\' Wp=\'12.6mm\'', ID=296)
+		Map(V='D_inset=\'3.1000000000000001mm\' G_slot=\'1mm\' h_sub=\'1.575mm\' Lg=\'40mm\' Lp=\'10.33mm\' t_cu=\'0.035000000000000003mm\' wf=\'4.9000000000000004mm\' Wg=\'40mm\' Wp=\'12.6mm\'', ID=307)
+		Map(V='D_inset=\'3.1000000000000001mm\' G_slot=\'1mm\' h_sub=\'1.575mm\' Lg=\'40mm\' Lp=\'9.6400000000000006mm\' t_cu=\'0.035000000000000003mm\' wf=\'4.9000000000000004mm\' Wg=\'40mm\' Wp=\'12.6mm\'', ID=175)
+	$end 'VariationIDs'
+	$begin 'LinkedDataList'
+	$end 'LinkedDataList'
+	$begin 'InitialMeshes'
+		M(VID=175, Ver=162, Dir='DV175_V162.imesh/')
+		M(VID=296, Ver=162, Dir='DV296_V162.imesh/')
+		M(VID=307, Ver=162, Dir='DV307_V162.imesh/')
+	$end 'InitialMeshes'
+	MeshAssemVersionID=100
+	$begin 'NextAssemVersionID'
+		NextUniqueID=107
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'DefinitionMeshes'
+		$begin 'DefMeshes_Comp-1'
+			DefinitionID=-1
+			VersionID=99
+			VIDMap('D_inset=\'3.1000000000000001mm\' G_slot=\'1mm\' h_sub=\'1.575mm\' Lg=\'40mm\' Lp=\'10.18mm\' t_cu=\'0.035000000000000003mm\' wf=\'4.9000000000000004mm\' Wg=\'40mm\' Wp=\'12.6mm\'', 300, 'D_inset=\'3.1000000000000001mm\' G_slot=\'1mm\' h_sub=\'1.575mm\' Lg=\'40mm\' Lp=\'10.33mm\' t_cu=\'0.035000000000000003mm\' wf=\'4.9000000000000004mm\' Wg=\'40mm\' Wp=\'12.6mm\'', 311, 'D_inset=\'3.1000000000000001mm\' G_slot=\'1mm\' h_sub=\'1.575mm\' Lg=\'40mm\' Lp=\'9.6400000000000006mm\' t_cu=\'0.035000000000000003mm\' wf=\'4.9000000000000004mm\' Wg=\'40mm\' Wp=\'12.6mm\'', 240)
+			DM(VID=240, Ver=99, Dir='NDV240_V99.dmesh/')
+			DM(VID=300, Ver=99, Dir='NDV300_V99.dmesh/')
+			DM(VID=311, Ver=99, Dir='NDV311_V99.dmesh/')
+		$end 'DefMeshes_Comp-1'
+	$end 'DefinitionMeshes'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=175, Ver=162, Dir='DV175_MI0_V162.sd/')
+			MI(VID=296, Ver=162, Dir='DV296_MI0_V162.sd/')
+			MI(VID=307, Ver=162, Dir='DV307_MI0_V162.sd/')
+		$end 'SubData'
+	$end 'MI'
+	VersionID2=163
+$end 'SolutionBlock1'
+$begin 'BlockMapName'
+	FileHeader='SolutionBlock1'
+	'SolutionKey(SimSetup=172, Instance=\'SetupDefinition\', Solution=-1, VersionID=0)'='SolutionBlock4'
+	'SolutionKey(SimSetup=172, Instance=\'SolutionDefinition\', Solution=173, VersionID=0)'='SolutionBlock2'
+	'SolutionKey(SimSetup=172, Instance=\'SolutionDefinition\', Solution=174, VersionID=178)'='SolutionBlock3'
+	'SolutionKey(SimSetup=172, Instance=\'SolutionDefinition\', Solution=215, VersionID=0)'='SolutionBlock5'
+	'SolutionKey(SimSetup=172, Instance=\'SolutionDefinition\', Solution=217, VersionID=0)'='SolutionBlock6'
+$end 'BlockMapName'
+$begin 'SolutionBlock2'
+	SolutionName='AdaptivePass'
+	SolutionID=173
+	V=0
+	$begin 'States'
+		F(VID=175, Ver=0)
+		F(VID=296, Ver=0)
+		F(VID=307, Ver=0)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(9400000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=1
+			M(VID=175, Ver=0, File='DV175_SOL173_M1_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M1_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M1_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			M(VID=175, Ver=0, File='DV175_SOL173_M2_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M2_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M2_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			M(VID=175, Ver=0, File='DV175_SOL173_M3_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M3_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M3_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=4
+			M(VID=175, Ver=0, File='DV175_SOL173_M4_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M4_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M4_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=5
+			M(VID=175, Ver=0, File='DV175_SOL173_M5_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M5_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M5_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=6
+			M(VID=175, Ver=0, File='DV175_SOL173_M6_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M6_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M6_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=7
+			M(VID=175, Ver=0, File='DV175_SOL173_M7_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M7_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M7_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=8
+			M(VID=175, Ver=0, File='DV175_SOL173_M8_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M8_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M8_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=9
+			M(VID=175, Ver=0, File='DV175_SOL173_M9_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M9_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M9_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=10
+			M(VID=175, Ver=0, File='DV175_SOL173_M10_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL173_M10_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M10_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=11
+			M(VID=296, Ver=0, File='DV296_SOL173_M11_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M11_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=12
+			M(VID=296, Ver=0, File='DV296_SOL173_M12_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL173_M12_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=13
+			M(VID=307, Ver=0, File='DV307_SOL173_M13_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=14
+			M(VID=307, Ver=0, File='DV307_SOL173_M14_V0.sd')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=15
+			M(VID=307, Ver=0, File='DV307_SOL173_M15_V0.sd')
+		$end 'SubData'
+	$end 'M'
+$end 'SolutionBlock2'
+$begin 'SolutionBlock3'
+	SolutionName='LastAdaptive'
+	SolutionID=174
+	V=178
+	$begin 'States'
+		F(VID=175, Ver=178)
+		F(VID=296, Ver=178)
+		F(VID=307, Ver=178)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(9400000000)
+		SolutionType=6
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=-1
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=0
+			M(VID=175, Ver=178, File='DV175_SOL174_M0_V178.sd')
+			M(VID=296, Ver=178, File='DV296_SOL174_M0_V178.sd')
+			M(VID=307, Ver=178, File='DV307_SOL174_M0_V178.sd')
+		$end 'SubData'
+	$end 'M'
+	$begin 'Fields'
+		IDDblMap(245, 9400000000)
+		$begin 'DataMap'
+			VID=175
+			Ver=178
+			F(DblID=245, Dir='DV175_S174_V178_F245/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=296
+			Ver=178
+			F(DblID=245, Dir='DV296_S174_V178_F245/')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=307
+			Ver=178
+			F(DblID=245, Dir='DV307_S174_V178_F245/')
+		$end 'DataMap'
+	$end 'Fields'
+$end 'SolutionBlock3'
+$begin 'SolutionBlock5'
+	SolutionName='Sweep_9p1_9p7_Overview'
+	SolutionID=215
+	V=0
+	$begin 'States'
+		F(VID=175, Ver=0)
+		F(VID=296, Ver=0)
+		F(VID=307, Ver=0)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(9100000000, 9105000000, 9110000000, 9115000000, 9120000000, 9125000000, 9130000000, 9135000000, 9140000000, 9145000000, 9150000000, 9155000000, 9160000000, 9165000000, 9170000000, 9175000000, 9180000000, 9185000000, 9190000000, 9195000000, 9200000000, 9205000000, 9210000000, 9215000000, 9220000000, 9225000000, 9230000000, 9235000000, 9240000000, 9245000000, 9250000000, 9255000000, 9260000000, 9265000000, 9270000000, 9275000000, 9280000000, 9285000000, 9290000000, 9295000000, 9300000000, 9305000000, 9310000000, 9315000000, 9320000000, 9325000000, 9330000000, 9335000000, 9340000000, 9345000000, 9350000000, 9355000000, 9360000000, 9365000000, 9370000000, 9375000000, 9380000000, 9385000000, 9390000000, 9395000000, 9400000000, 9405000000, 9410000000, 9415000000, 9420000000, 9425000000, 9430000000, 9435000000, 9440000000, 9445000000, 9450000000, 9455000000, 9460000000, 9465000000, 9470000000, 9475000000, 9480000000, 9485000000, 9490000000, 9495000000, 9500000000, 9505000000, 9510000000, 9515000000, 9520000000, 9525000000, 9530000000, 9535000000, 9540000000, 9545000000, 9550000000, 9555000000, 9560000000, 9565000000, 9570000000, 9575000000, 9580000000, 9585000000, 9590000000, 9595000000, 9600000000, 9605000000, 9610000000, 9615000000, 9620000000, 9625000000, 9630000000, 9635000000, 9640000000, 9645000000, 9650000000, 9655000000, 9660000000, 9665000000, 9670000000, 9675000000, 9680000000, 9685000000, 9690000000, 9695000000, 9700000000)
+		SolutionType=5
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=0
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=0
+			M(VID=175, Ver=0, File='DV175_SOL215_M0_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL215_M0_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL215_M0_V0.sd')
+		$end 'SubData'
+	$end 'M'
+	$begin 'TransientSolveStauts'
+		SS(VID=175, Ver=0, SS=1)
+		SS(VID=296, Ver=0, SS=1)
+	$end 'TransientSolveStauts'
+	$begin 'SolverUsage'
+		IDDblMap(278, 9700000000, 279, 9100000000, 280, 9250000000, 281, 9550000000, 282, 9625000000, 283, 9475000000, 284, 9325000000, 285, 9175000000)
+		$begin 'DataMap'
+			VID=175
+			Ver=0
+			SU(DblID=279, SU='DV175_S215_V0_F279_SU.txt')
+			SU(DblID=285, SU='DV175_S215_V0_F285_SU.txt')
+			SU(DblID=280, SU='DV175_S215_V0_F280_SU.txt')
+			SU(DblID=284, SU='DV175_S215_V0_F284_SU.txt')
+			SU(DblID=283, SU='DV175_S215_V0_F283_SU.txt')
+			SU(DblID=281, SU='DV175_S215_V0_F281_SU.txt')
+			SU(DblID=282, SU='DV175_S215_V0_F282_SU.txt')
+			SU(DblID=278, SU='DV175_S215_V0_F278_SU.txt')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=296
+			Ver=0
+			SU(DblID=279, SU='DV296_S215_V0_F279_SU.txt')
+			SU(DblID=285, SU='DV296_S215_V0_F285_SU.txt')
+			SU(DblID=280, SU='DV296_S215_V0_F280_SU.txt')
+			SU(DblID=284, SU='DV296_S215_V0_F284_SU.txt')
+			SU(DblID=283, SU='DV296_S215_V0_F283_SU.txt')
+			SU(DblID=281, SU='DV296_S215_V0_F281_SU.txt')
+			SU(DblID=282, SU='DV296_S215_V0_F282_SU.txt')
+			SU(DblID=278, SU='DV296_S215_V0_F278_SU.txt')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=307
+			Ver=0
+			SU(DblID=279, SU='DV307_S215_V0_F279_SU.txt')
+			SU(DblID=285, SU='DV307_S215_V0_F285_SU.txt')
+			SU(DblID=280, SU='DV307_S215_V0_F280_SU.txt')
+			SU(DblID=284, SU='DV307_S215_V0_F284_SU.txt')
+			SU(DblID=283, SU='DV307_S215_V0_F283_SU.txt')
+			SU(DblID=281, SU='DV307_S215_V0_F281_SU.txt')
+			SU(DblID=282, SU='DV307_S215_V0_F282_SU.txt')
+			SU(DblID=278, SU='DV307_S215_V0_F278_SU.txt')
+		$end 'DataMap'
+	$end 'SolverUsage'
+$end 'SolutionBlock5'
+$begin 'SolutionBlock6'
+	SolutionName='Sweep_9p3_9p5_Fine'
+	SolutionID=217
+	V=0
+	$begin 'States'
+		F(VID=175, Ver=0)
+		F(VID=296, Ver=0)
+		F(VID=307, Ver=0)
+	$end 'States'
+	$begin 'Definition'
+		SamplingInterpolation=false
+		Frequencies(9300000000, 9302500000, 9305000000, 9307500000, 9310000000, 9312500000, 9315000000, 9317500000, 9320000000, 9322500000, 9325000000, 9327500000, 9330000000, 9332500000, 9335000000, 9337500000, 9340000000, 9342500000, 9345000000, 9347500000, 9350000000, 9352500000, 9355000000, 9357500000, 9360000000, 9362500000, 9365000000, 9367500000, 9370000000, 9372500000, 9375000000, 9377500000, 9380000000, 9382500000, 9385000000, 9387500000, 9390000000, 9392500000, 9395000000, 9397500000, 9400000000, 9402500000, 9405000000, 9407500000, 9410000000, 9412500000, 9415000000, 9417500000, 9420000000, 9422500000, 9425000000, 9427500000, 9430000000, 9432500000, 9435000000, 9437500000, 9440000000, 9442500000, 9445000000, 9447500000, 9450000000, 9452500000, 9455000000, 9457500000, 9460000000, 9462500000, 9465000000, 9467500000, 9470000000, 9472500000, 9475000000, 9477500000, 9480000000, 9482500000, 9485000000, 9487500000, 9490000000, 9492500000, 9495000000, 9497500000, 9500000000)
+		SolutionType=5
+		CenterFreq=0
+	$end 'Definition'
+	IsImported=false
+	IsTable=false
+	IsMatrixDataTable=false
+	SweepID=1
+	KeepAllFastSweepFields=false
+	$begin 'M'
+		$begin 'SubData'
+			ID=0
+			M(VID=175, Ver=0, File='DV175_SOL217_M0_V0.sd')
+			M(VID=296, Ver=0, File='DV296_SOL217_M0_V0.sd')
+			M(VID=307, Ver=0, File='DV307_SOL217_M0_V0.sd')
+		$end 'SubData'
+	$end 'M'
+	$begin 'TransientSolveStauts'
+		SS(VID=175, Ver=0, SS=1)
+		SS(VID=296, Ver=0, SS=1)
+	$end 'TransientSolveStauts'
+	$begin 'SolverUsage'
+		IDDblMap(287, 9500000000, 288, 9300000000, 289, 9350000000, 290, 9450000000)
+		$begin 'DataMap'
+			VID=175
+			Ver=0
+			SU(DblID=288, SU='DV175_S217_V0_F288_SU.txt')
+			SU(DblID=289, SU='DV175_S217_V0_F289_SU.txt')
+			SU(DblID=290, SU='DV175_S217_V0_F290_SU.txt')
+			SU(DblID=287, SU='DV175_S217_V0_F287_SU.txt')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=296
+			Ver=0
+			SU(DblID=288, SU='DV296_S217_V0_F288_SU.txt')
+			SU(DblID=289, SU='DV296_S217_V0_F289_SU.txt')
+			SU(DblID=290, SU='DV296_S217_V0_F290_SU.txt')
+			SU(DblID=287, SU='DV296_S217_V0_F287_SU.txt')
+		$end 'DataMap'
+		$begin 'DataMap'
+			VID=307
+			Ver=0
+			SU(DblID=288, SU='DV307_S217_V0_F288_SU.txt')
+			SU(DblID=289, SU='DV307_S217_V0_F289_SU.txt')
+			SU(DblID=290, SU='DV307_S217_V0_F290_SU.txt')
+			SU(DblID=287, SU='DV307_S217_V0_F287_SU.txt')
+		$end 'DataMap'
+	$end 'SolverUsage'
+$end 'SolutionBlock6'
+$begin 'SolutionBlock4'
+	SimSetupID=172
+	SimSetupName='Setup_Adaptive_9p4GHz'
+	VersionID=0
+	$begin 'EmConvergenceData'
+		EmConv(VID=175, Ver=0, EmConv='DV175_S172_V0.EMConvData')
+		EmConv(VID=296, Ver=0, EmConv='DV296_S172_V0.EMConvData')
+		EmConv(VID=307, Ver=0, EmConv='DV307_S172_V0.EMConvData')
+	$end 'EmConvergenceData'
+	IsImported=false
+	IsTable=false
+	SolveSetupID=0
+	$begin 'CurrMeshes'
+		M(VID=175, Ver=0, Dir='DV175_S172_V0.cmesh/')
+		M(VID=296, Ver=0, Dir='DV296_S172_V0.cmesh/')
+		M(VID=307, Ver=0, Dir='DV307_S172_V0.cmesh/')
+	$end 'CurrMeshes'
+	MeshAssemVersionID=0
+	$begin 'NextAssemVersionID'
+		NextUniqueID=7
+		MoveBackwards=false
+	$end 'NextAssemVersionID'
+	$begin 'ADP'
+		$begin 'SubData'
+			ID=10
+			ADP(VID=175, Ver=0, Dir='DV175_S172_ADP10_V0.sd/')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=12
+			ADP(VID=296, Ver=0, Dir='DV296_S172_ADP12_V0.sd/')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=15
+			ADP(VID=307, Ver=0, Dir='DV307_S172_ADP15_V0.sd/')
+		$end 'SubData'
+	$end 'ADP'
+	$begin 'SU'
+		$begin 'SubData'
+			ID=1
+			SU(VID=175, Ver=0, File='DV175_S172_SD1_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD1_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD1_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=2
+			SU(VID=175, Ver=0, File='DV175_S172_SD2_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD2_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD2_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=3
+			SU(VID=175, Ver=0, File='DV175_S172_SD3_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD3_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD3_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=4
+			SU(VID=175, Ver=0, File='DV175_S172_SD4_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD4_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD4_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=5
+			SU(VID=175, Ver=0, File='DV175_S172_SD5_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD5_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD5_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=6
+			SU(VID=175, Ver=0, File='DV175_S172_SD6_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD6_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD6_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=7
+			SU(VID=175, Ver=0, File='DV175_S172_SD7_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD7_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD7_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=8
+			SU(VID=175, Ver=0, File='DV175_S172_SD8_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD8_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD8_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=9
+			SU(VID=175, Ver=0, File='DV175_S172_SD9_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD9_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD9_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=10
+			SU(VID=175, Ver=0, File='DV175_S172_SD10_V0.su')
+			SU(VID=296, Ver=0, File='DV296_S172_SD10_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD10_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=11
+			SU(VID=296, Ver=0, File='DV296_S172_SD11_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD11_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=12
+			SU(VID=296, Ver=0, File='DV296_S172_SD12_V0.su')
+			SU(VID=307, Ver=0, File='DV307_S172_SD12_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=13
+			SU(VID=307, Ver=0, File='DV307_S172_SD13_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=14
+			SU(VID=307, Ver=0, File='DV307_S172_SD14_V0.su')
+		$end 'SubData'
+		$begin 'SubData'
+			ID=15
+			SU(VID=307, Ver=0, File='DV307_S172_SD15_V0.su')
+		$end 'SubData'
+	$end 'SU'
+	$begin 'WaveAdapt'
+		WA(VID=175, Ver=0, A=1)
+		WA(VID=296, Ver=0, A=1)
+		WA(VID=307, Ver=0, A=1)
+	$end 'WaveAdapt'
+	$begin 'LastPassNumbers'
+		LP(VID=175, Ver=0, P=10)
+		LP(VID=296, Ver=0, P=12)
+		LP(VID=307, Ver=0, P=15)
+	$end 'LastPassNumbers'
+	$begin 'Profiles'
+		P(VID=175, Ver=0, File='DV175_S172_V0.profile')
+		P(VID=296, Ver=0, File='DV296_S172_V0.profile')
+		P(VID=307, Ver=0, File='DV307_S172_V0.profile')
+	$end 'Profiles'
+	$begin 'MI'
+		$begin 'SubData'
+			ID=0
+			MI(VID=175, Ver=0, Dir='DV175_S172_MI0_V0.sd/')
+			MI(VID=296, Ver=0, Dir='DV296_S172_MI0_V0.sd/')
+			MI(VID=307, Ver=0, Dir='DV307_S172_MI0_V0.sd/')
+		$end 'SubData'
+	$end 'MI'
+$end 'SolutionBlock4'
+$begin '$index$'
+	$begin '$index$'
+		BlockMapName(pos=2663, lin=46, lvl=0)
+		SolutionBlock2(pos=3262, lin=54, lvl=0)
+		SolutionBlock3(pos=6263, lin=159, lvl=0)
+		SolutionBlock5(pos=7287, lin=206, lvl=0)
+		SolutionBlock6(pos=11018, lin=278, lvl=0)
+		SolutionBlock4(pos=13609, lin=338, lvl=0)
+		SolutionBlock1(pos=370, lin=1, lvl=0)
+		$base_index$(pos=0, lin=1, lvl=0)
+		$index$(pos=17870, lin=482, lvl=0)
+	$end '$index$'
+$end '$index$'

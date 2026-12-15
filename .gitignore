@@ -1,0 +1,44 @@
+# ===== Secrets, credentials and personal agent state =====
+.codex/
+.agents/
+auth.json
+mcp_oauth.age
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*cookie*
+*Cookie*
+
+# ===== Run logs (agent proxies, solver consoles, diagnostics) =====
+*.log
+batch.log
+gcm-diagnose.log
+aedt_mcp_stdout.log
+aedt_mcp_stderr.log
+
+# ===== AEDT / PyAEDT runtime caches, locks and temp files =====
+*.lock
+*.auto
+*.tmp
+*.semaphore
+*.pyaedt/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ipynb_checkpoints/
+*.bak
+~$*
+*.tmp.*
+
+# ===== OS / editor / package caches =====
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+node_modules/
+.cache/

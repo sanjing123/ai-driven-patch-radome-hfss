@@ -1,0 +1,16 @@
+﻿adaptive_step,frequency_GHz,max_mag_delta_S,solver_message
+Adaptive Pass 1,9.4,,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.261e-02 and propagation constant is   1.611e+02
+Adaptive Pass 2,9.4,1.09333,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.221e-02 and propagation constant is   1.611e+02
+Adaptive Pass 3,9.4,0.71824,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.222e-02 and propagation constant is   1.611e+02
+Adaptive Pass 4,9.4,0.34703,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.222e-02 and propagation constant is   1.611e+02
+Adaptive Pass 5,9.4,0.12498,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.214e-02 and propagation constant is   1.611e+02
+Adaptive Pass 6,9.4,0.14379,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.215e-02 and propagation constant is   1.611e+02
+Adaptive Pass 7,9.4,0.05989,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.216e-02 and propagation constant is   1.611e+02
+Adaptive Pass 8,9.4,0.04594,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.211e-02 and propagation constant is   1.611e+02
+Adaptive Pass 9,9.4,0.0321,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.198e-02 and propagation constant is   1.612e+02
+Adaptive Pass 10,9.4,0.02034,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.200e-02 and propagation constant is   1.612e+02
+Adaptive Pass 11,9.4,0.01996,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.195e-02 and propagation constant is   1.612e+02
+Adaptive Pass 12,9.4,0.00988,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.182e-02 and propagation constant is   1.612e+02
+Adaptive Pass 13,9.4,0.01047,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.168e-02 and propagation constant is   1.612e+02
+Adaptive Pass 14,9.4,0.00482,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.174e-02 and propagation constant is   1.612e+02
+Adaptive Pass 15,9.4,0.00471,Port WavePort_Feed_50ohm supports an additional propagating and/or slowly decaying mode whose attenuation is   1.174e-02 and propagation constant is   1.612e+02

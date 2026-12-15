@@ -1,0 +1,8 @@
+﻿metric,unit,A0_value,A1_value,A1_minus_A0
+Peak directivity,dBi,7.094879,7.345820,+0.250941
+Peak IEEE gain (excludes mismatch),dBi,7.089149,7.175149,+0.086000
+Peak realized gain (includes mismatch),dBi,7.036706,6.579867,-0.456838
+Radiation efficiency,%,99.868135,96.146353,-3.721782
+Total efficiency,%,98.669440,83.831012,-14.838428
+Accepted power per 1 W incident,W/W_incident,0.987997210,0.871910459,-0.116086751
+Radiated power per 1 W incident,W/W_incident,0.986694386,0.838310106,-0.148384280

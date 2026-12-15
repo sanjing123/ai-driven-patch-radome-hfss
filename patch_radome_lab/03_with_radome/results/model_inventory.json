@@ -1,0 +1,150 @@
+{
+  "timestamp": "2026-12-15T18:43:47",
+  "aedt_version": "2023.1",
+  "project_file": "D:\\AEDT_project\\tianxian\\patch_radome_lab\\03_with_radome\\Patch_Radome_WithDome.aedt",
+  "design": "A1_Patch_WithDome",
+  "solution_type": "Modal",
+  "model_units": "mm",
+  "variables": {
+    "Lg": "40mm",
+    "Wg": "40mm",
+    "h_sub": "1.575mm",
+    "t_cu": "0.035mm",
+    "Lp": "10.33mm",
+    "Wp": "12.6mm",
+    "wf": "4.9mm",
+    "D_inset": "3.1mm",
+    "G_slot": "1mm"
+  },
+  "objects": {
+    "Substrate_Rogers5880": {
+      "type": "Solid",
+      "material": "rogers_rt_duroid_5880_dk2p20_df0p0009",
+      "bbox_mm": [
+        -20.0,
+        -20.0,
+        0.0,
+        20.0,
+        20.0,
+        1.575
+      ],
+      "volume_mm3": 2520.0
+    },
+    "Ground_Copper": {
+      "type": "Solid",
+      "material": "copper_annealed_58mspm",
+      "bbox_mm": [
+        -20.0,
+        -20.0,
+        -0.035,
+        20.0,
+        20.0,
+        0.0
+      ],
+      "volume_mm3": 56.0
+    },
+    "Patch_Radiating": {
+      "type": "Solid",
+      "material": "copper_annealed_58mspm",
+      "bbox_mm": [
+        -20.0,
+        -6.3,
+        1.575,
+        5.165,
+        6.3,
+        1.61
+      ],
+      "volume_mm3": 6.882732500000062
+    },
+    "RadiatingSurface": {
+      "type": "Solid",
+      "material": "vacuum",
+      "bbox_mm": [
+        -45.6382978723404,
+        -45.6382978723404,
+        -10.6732978723404,
+        45.6382978723404,
+        45.6382978723404,
+        46.1382978723404
+      ],
+      "bbox_source": "Derived from six native face centers; object.bounding_box is a known placeholder for open-region objects.",
+      "volume_mm3": 473321.0906494699
+    },
+    "PEC_PortBacking": {
+      "type": "Solid",
+      "material": "pec",
+      "bbox_mm": [
+        -21.4,
+        -12.25,
+        0.0,
+        -20.0,
+        12.25,
+        8.0
+      ],
+      "volume_mm3": 274.40000000000015
+    },
+    "dome": {
+      "type": "Solid",
+      "material": "Radome_Equivalent_Dk3p2_Df0p008",
+      "bbox_mm": [
+        -35.0,
+        -35.0,
+        0.5,
+        35.0,
+        35.0,
+        35.5
+      ],
+      "volume_mm3": 11037.898327733752
+    },
+    "PortSheet_Feed": {
+      "type": "Sheet",
+      "material": "vacuum",
+      "bbox_mm": [
+        -20.0,
+        -12.25,
+        5.55111512312578e-15,
+        -20.0,
+        12.25,
+        8.00000000000001
+      ],
+      "area_mm2": 195.99999999999997
+    }
+  },
+  "model_bbox_mm": [
+    -45.6382978723404,
+    -45.6382978723404,
+    -10.6732978723404,
+    45.6382978723404,
+    45.6382978723404,
+    46.1382978723404
+  ],
+  "boundaries": {
+    "Open1": {
+      "type": "Radiation",
+      "objects": [
+        "227"
+      ]
+    },
+    "WavePort_Feed_50ohm": {
+      "type": "Wave Port",
+      "objects": [
+        "255"
+      ]
+    }
+  },
+  "setups": {
+    "Setup_Adaptive_9p4GHz": {
+      "Frequency": "9.4GHz",
+      "MaximumPasses": 30,
+      "MaxDeltaS": 0.005,
+      "MinimumConvergedPasses": 2,
+      "PercentRefinement": 30,
+      "BasisOrder": 1
+    }
+  },
+  "solved_after_reopen": true,
+  "sweeps_solved_after_reopen": {
+    "Sweep_9p1_9p7_Overview": true,
+    "Sweep_9p3_9p5_Fine": true
+  }
+}

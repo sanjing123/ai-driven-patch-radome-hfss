@@ -1,0 +1,24 @@
+{
+  "frequency_GHz": 9.4,
+  "adaptive_complex_Gamma": {
+    "real": -0.3521481894996077,
+    "imag": 0.10871537698866215,
+    "magnitude": 0.368547663893883,
+    "dB": -8.670126746194876
+  },
+  "port_mode_1": {
+    "renormalized_Zo_ohm": {
+      "real": 50.0,
+      "imag": 0.0
+    },
+    "effective_epsilon": {
+      "real": 1.9416602181175977,
+      "imag": 0.0
+    },
+    "propagation_constant_gamma_per_m": {
+      "real": 0.1651760279906755,
+      "imag": 274.5197756800875
+    }
+  },
+  "note": "Complex Gamma equals S11 for the single renormalized 50-ohm wave port. Zo is the renormalized report value; Gamma is HFSS modal propagation constant alpha+j*beta in Np/m and rad/m."
+}
